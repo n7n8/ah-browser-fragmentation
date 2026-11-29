@@ -40,7 +40,7 @@ tree/main/
 ```
 
 *   **`2026/`**:
-    *   Contains browser kernel version data for this year.
+    *   Contains browser kernel version data for this year (under the conditions of a "newer Android system and a recent version of a browser").
 *   **[Media/](./Media/)**:
     *   Used to store image content.
 *   **[Archive/](./Archive/)**:
