@@ -56,20 +56,20 @@ tree/main/
 
 ### Current Browser Compatibility Baseline for Android in Mainland China (For Reference Only)
 
-Note: "Phased out" refers to at least one of the following: "kernel version has been replaced by a higher version", "new pre-installation has been stopped", "software has been removed from shelves/distribution stopped".
+Note: “Stop adding new supply” refers to at least one of the following: "kernel version has been replaced by a higher version", "new pre-installation has been stopped", "software has been removed from shelves/distribution stopped".
 
 1. Chromium 97 (becoming obsolete)
 
-- [x] Baidu App (phased out: September 2026; updatable)
-- [x] Honor shell browser (phased out: January 2026; for old Honor phones, it is almost "no update capability"—it's not that you cannot install com.honor.browser, but most users won't specifically install an additional browser)
+- [x] Baidu App (time at which new supply ceases: September 2026; updatable)
+- [x] Honor shell browser (time at which new supply ceases: January 2026; for old Honor phones, it is almost "no update capability"—it's not that you cannot install com.honor.browser, but most users won't specifically install an additional browser)
 
 2. Chromium 114
 
-- [x] HarmonyOS 2/3/4 Huawei Browser (phased out: March 2026, Enjoy 90 series release; updatable)
-- [x] HarmonyOS 2/3/4 Huawei Webview (phased out: March 2026, Enjoy 90 series release; Partially updatable)
-- [ ] OPPO Browser (Chromium 115) (not phased out; updatable)
-- [x] Honor Browser (Chromium 116) (phased out: October 2026; updatable)
-- [ ] Hihonor Webview (Chromium 116) (not phased out, still exists on new Honor low-end models; no update capability)
+- [x] HarmonyOS 2/3/4 Huawei Browser (time at which new supply ceases: March 2026, Enjoy 90 series release; updatable)
+- [x] HarmonyOS 2/3/4 Huawei Webview (time at which new supply ceases: March 2026, Enjoy 90 series release; Partially updatable)
+- [ ] OPPO Browser (Chromium 115) (the addition of new supply has not ceased; updatable)
+- [x] Honor Browser (Chromium 116) (time at which new supply ceases: October 2026; updatable)
+- [ ] Hihonor Webview (Chromium 116) (the addition of new supply has not ceased, still exists on new Honor low-end models; no update capability)
 
 ### Special Thanks (The following webpages have been backed up to the `Archive` folder)
 
