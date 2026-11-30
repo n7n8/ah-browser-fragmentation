@@ -4,7 +4,7 @@
 
 推荐使用 Microsoft Edge，在中国大陆 Android 应用商店、[Google Play](https://play.google.com/store/apps/details?id=com.microsoft.emmx) 均可下载
 
-下载链接：
+备用下载链接：
 [小米应用商店](https://m.app.mi.com/details?id=com.microsoft.emmx) [豌豆荚](https://m.wandoujia.com/apps/7672441)
 
 ## 系统Webview更新
@@ -126,16 +126,16 @@ adb shell dumpsys webviewupdate
 
 ### Google Webview（Android 5-9）
 
-浏览器内核版本：
+浏览器内核版本（表格内 WebView 版本号可点击，且均为 APKMirror 链接）：
 
 | Android | Webview |
 | --- | --- |
 | 5.0-5.1 (API 21-22) | [Chromium 95](https://www.apkmirror.com/apk/google-inc/android-system-webview/android-system-webview-95-0-4638-74-release/android-system-webview-95-0-4638-74-8-android-apk-download/) |
 | 6.0 (API 23) | [Chromium 106](https://www.apkmirror.com/apk/google-inc/android-system-webview/android-system-webview-106-0-5249-126-release/) |
-| 7.0-7.1 (API 24-25) | Chromium 119 |
-| 8.0-9 (API 26-28) | Chromium 138 |
+| 7.0-7.1 (API 24-25) | [Chromium 119](https://www.apkmirror.com/apk/google-inc/android-system-webview/android-system-webview-119-0-6045-194-release/android-system-webview-119-0-6045-194-7-android-apk-download/) |
+| 8.0-9 (API 26-28) | [Chromium 138](https://www.apkmirror.com/apk/google-inc/android-system-webview/android-system-webview-138-0-7204-181-release/android-system-webview-138-0-7204-181-5-android-apk-download/) |
 
-下载链接：[GitHub](https://github.com/n7n8/ah-browser-fragmentation/releases/tag/Google)
+备用下载链接：[GitHub](https://github.com/n7n8/ah-browser-fragmentation/releases/tag/Google)
 
 ### Huawei Webview
 
