@@ -196,6 +196,10 @@ adb shell dumpsys webviewupdate
 
 ## Amazon Webview
 
+> [!NOTE]
+> 
+> 适用范围：使用 Fire OS 的 Amazon 设备
+
 下载链接：[APKMirror](https://www.apkmirror.com/apk/amazon-mobile-llc/amazon-system-webview/)
 
 ## AOSP Webview（部分）
