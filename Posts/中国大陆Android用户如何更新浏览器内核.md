@@ -212,7 +212,7 @@ adb shell dumpsys webviewupdate
 
 > [!WARNING]
 > 
-> 若设备未 Root，无法完成 /product 目录挂载和替换操作。
+> 若设备未 Root，无法完成 `/product` 目录挂载和替换操作。
 > 
 > 建议优先使用 LineageOS 版 WebView，兼容性好，无需修改系统框架。
 
