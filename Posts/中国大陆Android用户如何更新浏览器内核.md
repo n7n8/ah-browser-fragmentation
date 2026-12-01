@@ -96,33 +96,33 @@ adb shell dumpsys webviewupdate
 
 ---
 
-> ① PC adb 安装
->
-> （`adb` 包含在 Android SDK Platform-Tools 软件包中）
->
-> Android SDK Platform-Tools 下载链接：
->
-> [全球站](https://developer.android.com/tools/releases/platform-tools#downloads) [CN站](https://developer.android.google.cn/tools/releases/platform-tools#downloads)
->
-> adb安装命令（可能需要加上`./`前缀）：
-> 
-> ```
-> adb install <APK文件路径>
-> ```
-> 
-> ---
-> 
-> ② Shizuku + InstallerX Revived 组合
-> 
-> <img src="https://github.com/rushiranpise/Shizuku-Next/blob/master/docs/logo.png" alt="Shizuku-Next" width="16" /> Shizuku（rushiranpise/Shizuku-Next）下载链接：
-> 
-> [GitHub下载链接](https://github.com/rushiranpise/Shizuku-Next) [使用教程](https://shizuku.rikka.app/zh-hans/guide/setup)
-> 
-> <img src="https://wxxsfxyzm.github.io/InstallerX-Revived-Website/ic_launcher.svg" alt="InstallerX Revived" width="16" /> InstallerX Revived 下载链接：
-> 
-> [GitHub](https://github.com/wxxsfxyzm/InstallerX-Revived) [Telegram](https://t.me/installerx_revived)
-> 
-> 对于小米手机用户，InstallerX Revived的Shizuku权限设置好后，建议在文件管理app中，长按apk文件，点击“分享-InstallerX Revived”进行安装
+   ① PC adb 安装
+   
+   （`adb` 包含在 Android SDK Platform-Tools 软件包中）
+
+   Android SDK Platform-Tools 下载链接：
+   
+   [全球站](https://developer.android.com/tools/releases/platform-tools#downloads) [CN站](https://developer.android.google.cn/tools/releases/platform-tools#downloads)
+
+   adb安装命令（可能需要加上`./`前缀）：
+   
+   ```
+   adb install <APK文件路径>
+   ```
+
+   ---
+   
+   ② Shizuku + InstallerX Revived 组合
+   
+   <img src="https://github.com/rushiranpise/Shizuku-Next/blob/master/docs/logo.png" alt="Shizuku-Next" width="16" /> Shizuku（rushiranpise/Shizuku-Next）下载链接：
+
+   [GitHub下载链接](https://github.com/rushiranpise/Shizuku-Next) [使用教程](https://shizuku.rikka.app/zh-hans/guide/setup)
+
+   <img src="https://wxxsfxyzm.github.io/InstallerX-Revived-Website/ic_launcher.svg" alt="InstallerX Revived" width="16" /> InstallerX Revived 下载链接：
+
+   [GitHub](https://github.com/wxxsfxyzm/InstallerX-Revived) [Telegram](https://t.me/installerx_revived)
+
+   对于小米手机用户，InstallerX Revived的Shizuku权限设置好后，建议在文件管理app中，长按apk文件，点击“分享-InstallerX Revived”进行安装
 
 ### Google Webview（Android 5-9）
 
