@@ -70,9 +70,9 @@ adb shell dumpsys webviewupdate
 
 优先级：Google Play → apk直接安装 → 小米特殊处理
 
-1. [Google Play](https://play.google.com/store/apps/details?id=com.google.android.webview)
+### [Google Play](https://play.google.com/store/apps/details?id=com.google.android.webview)
 
-2. apk直接安装
+### apk直接安装
 
 > [!NOTE]
 > 
@@ -84,7 +84,7 @@ adb shell dumpsys webviewupdate
 > 
 > [apkz](https://www.apkz.com/app/com.google.android.webview/en.html) [当快软件园](https://www.downkuai.com/android/167450.html)
 
-3. 小米特殊处理
+### 小米特殊处理
 
 > [!IMPORTANT]
 > 
