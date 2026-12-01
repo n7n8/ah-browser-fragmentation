@@ -154,8 +154,6 @@ adb shell dumpsys webviewupdate
 > 
 > versionCode 为 25011、25023 的 `com.huawei.triwebviewlib` 由于 **共享库版本号** 完全相同（170004310），导致多个 Chromium 132 内核的 Huawei Trichrome Library 无法共存！
 
----
-
 > Huawei Webview 从 132.0.6.304 (25011) 升级到 132.0.6.309 (25023) 时，需要留意你的手机有没有多余的 Huawei Trichrome Library
 
 1. 获得 Huawei Webview 的版本
