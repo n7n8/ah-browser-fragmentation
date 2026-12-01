@@ -70,7 +70,9 @@ adb shell dumpsys webviewupdate
 
 优先级：Google Play → apk直接安装 → MIUI/HyperOS特殊处理
 
-### [Google Play](https://play.google.com/store/apps/details?id=com.google.android.webview)
+### Google Play 直接更新
+
+[Android System WebView | Apps on Google Play](https://play.google.com/store/apps/details?id=com.google.android.webview)
 
 ### apk直接安装
 
