@@ -68,13 +68,13 @@ adb shell dumpsys webviewupdate
 
 ## Google Webview（Android 10+）
 
-优先级：Google Play → apk直接安装 → MIUI/HyperOS特殊处理
+优先级：Google Play → apk 直接安装 → MIUI/HyperOS特殊处理
 
 ### Google Play 直接更新
 
 [Android System WebView | Apps on Google Play](https://play.google.com/store/apps/details?id=com.google.android.webview)
 
-### apk直接安装
+### apk 直接安装
 
 对于 **支持 Google Webview 的** vivo（含 iQOO）、OPPO（含 一加、Realme）、荣耀、三星、联想（含 摩托罗拉）、中兴（含 红魔、努比亚）手机用户，直接安装下载好的 Android System Webview apk 即可
 
