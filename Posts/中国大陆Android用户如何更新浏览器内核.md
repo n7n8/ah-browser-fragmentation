@@ -210,6 +210,12 @@ adb shell dumpsys webviewupdate
 
 ### Root权限升级方式（适用于部分电视盒子）
 
+> [!WARNING]
+> 
+> 若设备未 Root，无法完成 /product 目录挂载和替换操作。
+> 
+> 建议优先使用 LineageOS 版 WebView，兼容性好，无需修改系统框架。
+
 1. 连接设备
 
    ADB 命令打开
@@ -276,12 +282,6 @@ adb shell dumpsys webviewupdate
 - ✅ 验证是否成功
    
    重启后再次访问检测网址，确认 WebView 版本已更新。
-   
-- ⚠️ 注意事项
-   
-   若设备未 Root，无法完成 /product 目录挂载和替换操作。
-   
-   建议优先使用 LineageOS 版 WebView，兼容性好，无需修改系统框架。
 
 [TVbox-interface/WebView 手动升级教程.md](https://github.com/dlgt7/TVbox-interface/blob/main/WebView%20%E6%89%8B%E5%8A%A8%E5%8D%87%E7%BA%A7%E6%95%99%E7%A8%8B.md) 
 
