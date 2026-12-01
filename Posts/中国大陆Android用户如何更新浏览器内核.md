@@ -1,4 +1,4 @@
-## 浏览器选择
+# 浏览器选择
 
 <img src="../Media/EdgeBrowser.avif" alt="Microsoft Edge" width="100">
 
@@ -7,7 +7,7 @@
 备用下载链接：
 [小米应用商店](https://m.app.mi.com/details?id=com.microsoft.emmx) [豌豆荚](https://m.wandoujia.com/apps/7672441)
 
-## 系统Webview更新
+# 系统Webview更新
 
 <p align="center">
    <img src="../Media/Android%20System%20WebView.png" width="50" alt="Android System Webview">
@@ -19,7 +19,7 @@
 
 以下建议有一定动手能力的用户采用。
 
-### 如何确定你的手机是哪种 Webview？
+## 如何确定你的手机是哪种 Webview？
 
 配置开发者选项教程：[全球站](https://developer.android.com/studio/debug/dev-options?hl=zh-cn) [CN站](https://developer.android.google.cn/studio/debug/dev-options?hl=zh-cn)
 
@@ -66,7 +66,7 @@ adb shell dumpsys webviewupdate
 </table>
 </div>
 
-### Google Webview（Android 10+）
+## Google Webview（Android 10+）
 
 优先级：Google Play → apk直接安装 → 小米特殊处理
 
@@ -118,7 +118,7 @@ adb shell dumpsys webviewupdate
 
    对于小米手机用户，InstallerX Revived的Shizuku权限设置好后，建议在文件管理app中，长按apk文件，点击“分享-InstallerX Revived”进行安装
 
-### Google Webview（Android 5-9）
+## Google Webview（Android 5-9）
 
 浏览器内核版本（表格内 WebView 版本号可点击，且均为 APKMirror 链接）：
 
@@ -131,7 +131,7 @@ adb shell dumpsys webviewupdate
 
 备用下载链接：[GitHub](https://github.com/n7n8/ah-browser-fragmentation/releases/tag/Google)
 
-### Huawei Webview
+## Huawei Webview
 
 > [!NOTE]
 > 
@@ -180,13 +180,13 @@ adb shell dumpsys webviewupdate
 
 4. 在文件管理器安装新版 Huawei Trichrome Library
 
-### Huawei Webview（Android 7-9）
+## Huawei Webview（Android 7-9）
 
 浏览器内核版本：Chromium 114
 
 下载链接：[APKMirror](https://www.apkmirror.com/apk/huawei/huawei-webview-2/huawei-webview-114-0-4-327-release/) [apkz](https://www.apkz.com/app/com.huawei.webview)
 
-### Hihonor Webview
+## Hihonor Webview
 
 > [!NOTE]
 > 
@@ -196,11 +196,11 @@ adb shell dumpsys webviewupdate
 
 下载链接：[GitHub](https://github.com/n7n8/ah-browser-fragmentation/releases/tag/Honor)
 
-### Amazon Webview
+## Amazon Webview
 
 下载链接：[APKMirror](https://www.apkmirror.com/apk/amazon-mobile-llc/amazon-system-webview/)
 
-### AOSP Webview（部分）
+## AOSP Webview（部分）
 
 LineageOS Webview 下载链接
 
@@ -284,7 +284,7 @@ Root权限升级方式（适用于部分电视盒子）：
 [TVbox-interface/WebView 手动升级教程.md](https://github.com/dlgt7/TVbox-interface/blob/main/WebView%20%E6%89%8B%E5%8A%A8%E5%8D%87%E7%BA%A7%E6%95%99%E7%A8%8B.md) 
 
 ---
-### 💡后话
+## 💡后话
 
 <details>
    <summary>
