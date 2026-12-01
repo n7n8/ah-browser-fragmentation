@@ -83,8 +83,6 @@ adb shell dumpsys webviewupdate
 > [APKMirror](https://www.apkmirror.com/apk/google-inc/android-system-webview) [Uptodown](https://android-system-webview.en.uptodown.com/android) [APKPure](https://apkpure.com/android-system-webview-app/com.google.android.webview/amp)
 > 
 > [apkz](https://www.apkz.com/app/com.google.android.webview/en.html) [当快软件园](https://www.downkuai.com/android/167450.html)
-> 
-> <!-- 注意：请不要用APKPure下载非系统应用，尤其是Telegram -->
 
 3. 小米特殊处理
 
@@ -93,8 +91,6 @@ adb shell dumpsys webviewupdate
 > 需要在“开发者设置”中打开 `USB 调试`，并且打开 `USB调试（安全设置）`、`USB安装`
 
 > 如果你是 **不方便使用 Google Play** 的小米手机用户，建议使用 PC adb 安装或 Shizuku + InstallerX Revived 的组合（因为不能直接安装系统 apk）
-
----
 
    ① PC adb 安装
    
@@ -109,8 +105,6 @@ adb shell dumpsys webviewupdate
    ```
    adb install <APK文件路径>
    ```
-
-   ---
    
    ② Shizuku + InstallerX Revived 组合
    
