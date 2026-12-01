@@ -93,9 +93,9 @@ adb shell dumpsys webviewupdate
 > 需要在“开发者设置”中打开 `USB 调试`，并且打开 `USB调试（安全设置）`、`USB安装`
 
 > 如果你是 **不方便使用 Google Play** 的小米手机用户，建议使用 PC adb 安装或 Shizuku + InstallerX Revived 的组合（因为不能直接安装系统 apk）
-> 
-> ---
-> 
+
+---
+
 > ① PC adb 安装
 >
 > （`adb` 包含在 Android SDK Platform-Tools 软件包中）
@@ -159,10 +159,10 @@ adb shell dumpsys webviewupdate
 > [!WARNING]
 > 
 > versionCode 为 25011、25023 的 `com.huawei.triwebviewlib` 由于 **共享库版本号** 完全相同（170004310），导致多个 Chromium 132 内核的 Huawei Trichrome Library 无法共存！
-> 
-> 需要留意你的手机有没有多余的 Huawei Trichrome Library
->
-> ---
+
+---
+
+> （需要留意你的手机有没有多余的 Huawei Trichrome Library）
 > 
 > 获得 Huawei Webview 的版本
 >
