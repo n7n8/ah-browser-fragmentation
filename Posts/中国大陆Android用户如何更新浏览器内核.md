@@ -162,15 +162,15 @@ adb shell dumpsys webviewupdate
 
 ---
 
-> （需要留意你的手机有没有多余的 Huawei Trichrome Library）
+> Huawei Webview 从 132.0.6.304 (25011) 升级到 132.0.6.309 (25023) 时，需要留意你的手机有没有多余的 Huawei Trichrome Library
 
-1. 获得 Huawei Webview 的版本（记下看到的 共享库版本号 ①）
+1. 获得 Huawei Webview 的版本
 
    ```
    adb shell pm dump com.huawei.webview | grep version
    ```
 
-2. 获得 TrichromeLibrary 的版本（记下看到的 共享库版本号 ②）
+2. 获得 TrichromeLibrary 的版本
 
    ```
    adb shell dumpsys package | grep name:com
@@ -178,13 +178,13 @@ adb shell dumpsys webviewupdate
 
 3. 卸载多余的 Huawei Trichrome Library
 
-   （留意 共享库版本号，只需要卸载“②有出现且①没有出现”的 共享库版本号 相关的 Trichrome Library，或同 **共享库版本号**，但为较旧 versionCode 的 Trichrome Library！）
-
    以 `com.huawei.triwebviewlib_170004310` 为例：
 
    ```
    adb shell pm uninstall com.huawei.triwebviewlib_170004310
    ```
+
+4. 在文件管理器安装新版 Huawei Trichrome Library
 
 ### Huawei Webview（Android 7-9）
 
