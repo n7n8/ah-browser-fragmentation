@@ -227,13 +227,19 @@ adb shell dumpsys webviewupdate
 
    方法一：安装 Via 浏览器 打开检测网址
    
-   方法二：ADB 命令打开
+   方法二：ADB 命令打开检测网页
 
    ```
    adb shell am start -a android.intent.action.VIEW -d https://ie.icoa.cn/
    ```
+
+   方法三：ADB 命令检查 Webview 版本
+
+   ```
+   adb shell pm dump com.android.webview | grep version
+   ```
    
-3. 备份原 WebView
+4. 备份原 WebView
 
    ```
    adb shell pm path com.android.webview
@@ -243,7 +249,7 @@ adb shell dumpsys webviewupdate
    adb pull /product/app/webview/webview.apk C:\Users\你的用户名\Downloads
    ```
    
-4. 获取写入权限
+5. 获取写入权限
 
    ```
    adb shell
@@ -257,13 +263,13 @@ adb shell dumpsys webviewupdate
    mount -o remount,rw,seclabel,relatime /dev/block/dm-1 /product
    ```
    
-5. 删除旧版本
+6. 删除旧版本
 
    ```
    adb shell rm -rf /product/app/webview/webview.apk
    ```
    
-6. 安装新版本
+7. 安装新版本
     
    将新版 WebView（如 webview_106.0.5259.72.apk）放入 U 盘
    
@@ -273,7 +279,7 @@ adb shell dumpsys webviewupdate
    adb install webview_106.0.5259.72.apk
    ```
    
-7. 重启设备
+8. 重启设备
 
    ```
    adb reboot
