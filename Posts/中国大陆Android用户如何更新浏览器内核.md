@@ -220,7 +220,82 @@ LineageOS Webview 下载链接
 
 [APKMirror](https://www.apkmirror.com/apk/lineageos/android-system-webview-2/) [Huang1111网盘（版本较旧，适合旧系统）](https://pan.huang1111.cn/s/O7VyHL?path=%2Fcom.android.webview)
 
-Root权限升级方式：[TVbox-interface/WebView 手动升级教程.md](https://github.com/dlgt7/TVbox-interface/blob/main/WebView%20%E6%89%8B%E5%8A%A8%E5%8D%87%E7%BA%A7%E6%95%99%E7%A8%8B.md) （适用于部分电视盒子）
+Root权限升级方式（适用于部分电视盒子）：
+
+1. 连接设备
+
+   ADB 命令打开
+   ```
+   adb connect 盒子IP
+   ```
+   
+2. 查看当前 WebView 版本
+
+   方法一：安装 Via 浏览器 打开检测网址
+   
+   方法二：ADB 命令打开
+
+   ```
+   adb shell am start -a android.intent.action.VIEW -d https://ie.icoa.cn/
+   ```
+   
+3. 备份原 WebView
+
+   ```
+   adb shell pm path com.android.webview
+   ```
+   
+   ```
+   adb pull /product/app/webview/webview.apk C:\Users\你的用户名\Downloads
+   ```
+   
+4. 获取写入权限
+
+   ```
+   adb shell
+   ```
+   
+   ```
+   su
+   ```
+   
+   ```
+   mount -o remount,rw,seclabel,relatime /dev/block/dm-1 /product
+   ```
+   
+5. 删除旧版本
+
+   ```
+   adb shell rm -rf /product/app/webview/webview.apk
+   ```
+   
+6. 安装新版本
+    
+   将新版 WebView（如 webview_106.0.5259.72.apk）放入 U 盘
+   
+   使用文件管理器或 ADB 安装：
+   
+   ```
+   adb install webview_106.0.5259.72.apk
+   ```
+   
+7. 重启设备
+
+   ```
+   adb reboot
+   ```
+   
+- ✅ 验证是否成功
+   
+   重启后再次访问检测网址，确认 WebView 版本已更新。
+   
+- ⚠️ 注意事项
+   
+   若设备未 Root，无法完成 /product 目录挂载和替换操作。
+   
+   建议优先使用 LineageOS 版 WebView，兼容性好，无需修改系统框架。
+
+[TVbox-interface/WebView 手动升级教程.md](https://github.com/dlgt7/TVbox-interface/blob/main/WebView%20%E6%89%8B%E5%8A%A8%E5%8D%87%E7%BA%A7%E6%95%99%E7%A8%8B.md) 
 
 ---
 ### 💡后话
