@@ -90,9 +90,9 @@ adb shell dumpsys webviewupdate
 > 
 > 需要在“开发者设置”中打开 `USB 调试`，并且打开 `USB调试（安全设置）`、`USB安装`
 
-> 如果你是 **不方便使用 Google Play** 的小米手机用户，建议使用 PC adb 安装或 Shizuku + InstallerX Revived 的组合（因为不能直接安装系统 apk）
+如果你是 **不方便使用 Google Play** 的小米手机用户，建议使用 PC adb 安装或 Shizuku + InstallerX Revived 的组合（因为不能直接安装系统 apk）
 
-   ① PC adb 安装
+1. PC adb 安装
    
    （`adb` 包含在 Android SDK Platform-Tools 软件包中）
 
@@ -106,7 +106,7 @@ adb shell dumpsys webviewupdate
    adb install <APK文件路径>
    ```
    
-   ② Shizuku + InstallerX Revived 组合
+2. Shizuku + InstallerX Revived 组合
    
    <img src="https://github.com/rushiranpise/Shizuku-Next/blob/master/docs/logo.png" alt="Shizuku-Next" width="16" /> Shizuku（rushiranpise/Shizuku-Next）下载链接：
 
