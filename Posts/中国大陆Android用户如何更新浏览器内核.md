@@ -5,7 +5,7 @@
 推荐使用 Microsoft Edge，在中国大陆 Android 应用商店、[Google Play](https://play.google.com/store/apps/details?id=com.microsoft.emmx) 均可下载
 
 备用下载链接：
-[小米应用商店](https://m.app.mi.com/details?id=com.microsoft.emmx) [豌豆荚](https://m.wandoujia.com/apps/7672441)
+[小米应用商店](https://m.app.mi.com/details?id=com.microsoft.emmx) [联想应用商店](https://3g.lenovomm.com/redsea/com.microsoft.emmx) [豌豆荚](https://m.wandoujia.com/apps/7672441)
 
 # 系统Webview更新
 
