@@ -70,7 +70,7 @@ adb shell dumpsys webviewupdate
 
 > [!NOTE]
 > 
-> 在 2026 年，Google Webview 及 Android Chrome [陆续放弃了 Trichrome Library 架构](./Trichrome%20Library废弃历史概况.md)。因此，本教程不会再涉及 Trichrome Library。
+> 在 2026 年，Google Webview 及 Android Chrome [陆续放弃了 Trichrome Library 架构](./Trichrome%20Library废弃历史概况.md)。因此，本教程的 Google Webview 部分不会再涉及 Trichrome Library。
 
 优先级：Google Play → apk 直接安装 → MIUI/HyperOS特殊处理
 
