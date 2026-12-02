@@ -160,13 +160,15 @@ adb shell dumpsys webviewupdate
 
 > Huawei Webview 从 132.0.6.304 (25011) 升级到 132.0.6.309 (25023) 时，需要留意你的手机有没有多余的 Huawei Trichrome Library
 
+更新 Huawei Trichrome Library 的步骤↓
+
 1. 获得 Huawei Webview 的版本
 
    ```
    adb shell pm dump com.huawei.webview | grep version
    ```
 
-2. 获得 TrichromeLibrary 的版本
+2. 获得 Trichrome Library 的版本
 
    ```
    adb shell dumpsys package | grep name:com
