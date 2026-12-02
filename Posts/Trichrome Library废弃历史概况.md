@@ -1,4 +1,4 @@
-背景：随着Chrome&Webview 139不再支持Android 8/9，两者不再提供单体apk形式，仅提供本体（其中Webview是apk，Chrome是apks）+Trichrome apk形式，为手动更新带来了极大不便。且Webview与Chrome通常不是同步更新的，这导致Trichrome经常不能节省任何存储空间。我的观点是支持Trichrome Library废弃
+背景：随着Chrome&Webview 139不再支持Android 8/9，两者不再提供单体apk形式，仅提供本体（其中Webview是apk，Chrome是apks）+Trichrome apk形式，为手动更新带来了极大不便。且根据[Chromium Dash](https://chromiumdash.appspot.com/schedule)的推送百分比，Webview与Chrome通常不是同步更新的，这导致Trichrome经常不能节省任何存储空间。我的观点是支持Trichrome Library废弃
 
 Webview
 - Canary：146.0.7666.0(2026/2/3)彻底废弃
