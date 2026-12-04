@@ -299,7 +299,7 @@ adb shell dumpsys webviewupdate
   adb shell pm dump com.android.webview | grep version
   ```
 
-[TVbox-interface/WebView 手动升级教程.md](https://github.com/dlgt7/TVbox-interface/blob/main/WebView%20%E6%89%8B%E5%8A%A8%E5%8D%87%E7%BA%A7%E6%95%99%E7%A8%8B.md) 
+教程来源：[TVbox-interface/WebView 手动升级教程.md](https://github.com/dlgt7/TVbox-interface/blob/main/WebView%20%E6%89%8B%E5%8A%A8%E5%8D%87%E7%BA%A7%E6%95%99%E7%A8%8B.md) 
 
 ## 💡后话
 
