@@ -97,14 +97,12 @@ adb shell dumpsys webviewupdate
 如果你是 **不方便使用 Google Play** 的小米手机用户，建议使用 PC adb 安装或 Shizuku + InstallerX Revived 的组合（因为不能直接安装系统 apk）
 
 1. PC adb 安装
-   
-   （`adb` 包含在 Android SDK Platform-Tools 软件包中）
 
    Android SDK Platform-Tools 下载链接：
    
-   [全球站](https://developer.android.com/tools/releases/platform-tools#downloads) [CN站](https://developer.android.google.cn/tools/releases/platform-tools#downloads)
+   [Windows](https://dl.google.com/android/repository/platform-tools-latest-windows.zip) [Linux](https://dl.google.com/android/repository/platform-tools-latest-linux.zip) [Mac](https://dl.google.com/android/repository/platform-tools-latest-darwin.zip)
 
-   adb安装命令（可能需要加上`./`前缀）：
+   adb安装命令（如果使用 Windows PowerShell，或 Linux、Mac 的终端，所有 `adb` 都要替换成 `./adb`）：
    
    ```
    adb install <APK文件路径>
