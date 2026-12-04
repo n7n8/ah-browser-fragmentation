@@ -15,7 +15,3 @@
 [Android浏览器内核更新机制全图景](./Android%E6%B5%8F%E8%A7%88%E5%99%A8%E5%86%85%E6%A0%B8%E6%9B%B4%E6%96%B0%E6%9C%BA%E5%88%B6%E5%85%A8%E5%9B%BE%E6%99%AF.md)
 
 [中国大陆Android用户如何更新浏览器内核](./%E4%B8%AD%E5%9B%BD%E5%A4%A7%E9%99%86Android%E7%94%A8%E6%88%B7%E5%A6%82%E4%BD%95%E6%9B%B4%E6%96%B0%E6%B5%8F%E8%A7%88%E5%99%A8%E5%86%85%E6%A0%B8.md)
-
-<!--
-<https://www.canva.cn/help/update-android-webview-version/>
--->
