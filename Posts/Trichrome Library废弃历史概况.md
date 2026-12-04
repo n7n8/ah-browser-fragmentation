@@ -16,6 +16,8 @@ Chrome
 - 彻底废弃：仅存在不依赖Trichrome的包
 - 出现独立包：既存在不依赖Trichrome的包，也存在依赖Trichrome的包
 
+---
+
 GitHub仓库推荐：
 
 [entr0pia/trichromelibrary-squoosh | 移除过时的 TrichromeLibrary](https://github.com/entr0pia/trichromelibrary-squoosh)
