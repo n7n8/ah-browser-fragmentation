@@ -102,7 +102,7 @@ adb shell dumpsys webviewupdate
    
    [Windows](https://dl.google.com/android/repository/platform-tools-latest-windows.zip) [Linux](https://dl.google.com/android/repository/platform-tools-latest-linux.zip) [Mac](https://dl.google.com/android/repository/platform-tools-latest-darwin.zip)
 
-   adb安装命令（如果使用 Windows PowerShell，或 Linux、Mac 的终端，所有 `adb` 都要替换成 `./adb`）：
+   adb安装命令（如果使用 PowerShell，或 Linux、Mac 的终端，所有 `adb` 都要替换成 `./adb`）：
    
    ```
    adb install <APK文件路径>
