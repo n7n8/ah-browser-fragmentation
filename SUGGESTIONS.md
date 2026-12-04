@@ -4,7 +4,7 @@
 2. HONOR（荣耀终端股份有限公司）需要停止在低端手机（尤其是 Play 系列、畅玩系列）预装 Hihonor Webview，将 Google Webview 预装在**所有**新款手机上（包括不预装 GMS 的手机）。
 3. Huawei（华为终端有限公司）需要做到废除 Huawei Trichrome Library，将 Huawei Webview 恢复为单一`.apk`结构。
 4. Huawei（华为终端有限公司）需要保证对所有**底层基于 Android 8.0-9** 的 **EMUI、HarmonyOS 2-4** 华为设备推送基于 Chromium 132 的 Huawei Webview；对所有**底层基于 Android 10 及以上**的 **EMUI、HarmonyOS 2-4** 华为设备推送基于 Chromium 144 的 Huawei Webview。
-5. Huawei（华为终端有限公司）需要保证 **HarmonyOS 5 及以上**的华为设备的卓易通的 Huawei Webview 的 Chromium 版本严格对齐（基于 OpenHarmony 的）宿主机的 ArkWeb 的 Chromium 版本。
+5. Huawei（华为终端有限公司）需要保证 **HarmonyOS 5 及以上**的华为设备的卓易通（Android 兼容层）的 Huawei Webview 的 Chromium 版本严格对齐（基于 OpenHarmony 的）宿主机的 ArkWeb 的 Chromium 版本。
 
 ### 关于“动态加载内核”
 
