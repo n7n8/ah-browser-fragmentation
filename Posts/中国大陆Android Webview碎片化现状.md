@@ -43,6 +43,6 @@ Canva 中国版与国际版文档区别，也可以侧面验证这一现象：
 
 "[Android System WebView](https://play.google.com/store/apps/details?id=com.google.android.webview) version 99 or higher."
 
-[国际版](https://www.canva.com/help/technical-requirements)
+——[国际版](https://www.canva.com/help/technical-requirements)
 
 但是，你作为GitHub访客/用户，真的无法直接更新安卓WebView版本吗？可以试试[这个教程](./%E4%B8%AD%E5%9B%BD%E5%A4%A7%E9%99%86Android%E7%94%A8%E6%88%B7%E5%A6%82%E4%BD%95%E6%9B%B4%E6%96%B0%E6%B5%8F%E8%A7%88%E5%99%A8%E5%86%85%E6%A0%B8.md)！
