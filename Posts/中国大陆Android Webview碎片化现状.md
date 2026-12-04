@@ -33,7 +33,7 @@ Magisk 模块推荐：[Unlock CN GMS](https://github.com/fei-ke/unlock-cn-gms)
 
 ---
 
-Canva 中国版与国际版文档区别，也可以侧面验证这一现象：
+#### Canva 中国版与国际版文档区别，也可以侧面验证这一现象
 
 “Canva可画目前支持的最低WebView版本为99。如果你的设备运行的是Android 12以下版本，升级系统时可能会遇到问题。”
 
