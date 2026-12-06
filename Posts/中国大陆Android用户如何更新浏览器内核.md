@@ -138,6 +138,8 @@ adb shell dumpsys webviewupdate
 > [!NOTE]
 > 
 > 适用范围：不内置 GMS 框架、搭载 EMUI 或 HarmonyOS 2/3/4 的华为手机
+>
+> HarmonyOS 5+ 的卓易通容器无法更新
 
 > [!NOTE]
 > 
