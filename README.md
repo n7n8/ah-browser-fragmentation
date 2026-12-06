@@ -30,8 +30,9 @@
 
 ```
 tree/main/
-├── 20##/20##.##.##.md
-├── 20##/data_20##.json
+├── 20##/
+│    ├──20##.##.##.md
+│    └── data_20##.json
 ├── Archive/
 ├── Table/
 ├── Posts/
