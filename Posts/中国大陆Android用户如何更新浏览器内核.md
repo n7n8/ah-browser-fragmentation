@@ -174,7 +174,7 @@ adb shell dumpsys webviewupdate
    adb shell dumpsys package | grep name:com
    ```
 
-3. 卸载多余的 Huawei Trichrome Library
+3. 卸载旧版 Huawei Trichrome Library
 
    以 `com.huawei.triwebviewlib_170004310` 为例：
 
