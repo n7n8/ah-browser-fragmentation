@@ -30,17 +30,19 @@ More importantly, these statistics almost completely ignore the fragmentation of
 
 ```
 tree/main/
-├── 2026/
-├── Media/
+├── 20##/
+├── 20##/data_20##.json
 ├── Archive/
 ├── Table/
 ├── Posts/
 ├── TL;DR/
-└── data.json
+└── Media/
 ```
 
 *   **`2026/`**:
     *   Contains browser kernel version data for this year (under the conditions of a "newer Android system and a recent version of a browser").
+*   **`data_20##.json`**：
+    *   A machine-readable document containing data on browser engine versions.
 *   **[Media/](./Media/)**:
     *   Used to store image content.
 *   **[Archive/](./Archive/)**:
@@ -51,8 +53,6 @@ tree/main/
     *   Mainly describes the update mechanism of Android browser kernels in mainland China.
 *   **[TL;DR/](./TL;DR/)**:
     *   I'm too lazy to summarize. 😅
-*   **`data_20##.json`**：
-    *   A machine-readable document containing data on browser engine versions.
 
 ### Current Browser Compatibility Baseline for Android in Mainland China (For Reference Only)
 
