@@ -78,7 +78,7 @@ adb shell dumpsys webviewupdate
 
 > [!IMPORTANT]
 >
-> 在 2025 年 7 月开始，较新版本的 Android 手机的 Android System Webview 更新入口被归类进“Google 设置 > 系统服务”，且在 Google Play 的搜索框搜索“Android System Webview”不再能搜索到结果。如果你是国行小米、荣耀手机的用户（“Google 设置”入口被隐藏），可以参考 [CN-Android-GMS.md](https://github.com/n7n8/n7n8/blob/main/CN-Android-GMS.md) 打开“Google 设置”。
+> 大约在 2025 年 7 月开始，较新版本的 Android 手机的 Android System Webview 更新入口被归类进“Google 设置 > 系统服务”，且在 Google Play 的搜索框搜索“Android System Webview”不再能搜索到结果。如果你是国行小米、荣耀手机的用户（“Google 设置”入口被隐藏），可以参考 [CN-Android-GMS.md](https://github.com/n7n8/n7n8/blob/main/CN-Android-GMS.md) 打开“Google 设置”。
 
 [Android System WebView | Apps on Google Play](https://play.google.com/store/apps/details?id=com.google.android.webview)
 
