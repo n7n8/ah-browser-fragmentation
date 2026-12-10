@@ -83,7 +83,7 @@ adb shell dumpsys webviewupdate
 
 Play 商店链接↓
 
-[Android System WebView | Apps on Google Play](https://play.google.com/store/apps/details?id=com.google.android.webview)
+[<img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" width="323" height="125" />](https://play.google.com/store/apps/details?id=com.google.android.webview)
 
 ### apk 直接安装
 
