@@ -238,7 +238,7 @@ Play 商店链接↓
    
 2. 查看当前 WebView 版本
 
-   方法一：安装 Via 浏览器 打开检测网址
+   方法一：安装 [Via 浏览器](https://viayoo.com/zh-cn/docs/get-via.html) 打开 User-Agent 检测网址
    
    方法二：ADB 命令打开检测网页
 
