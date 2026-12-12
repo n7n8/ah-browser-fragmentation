@@ -213,7 +213,7 @@ Play 商店链接↓
 > 
 > 适用范围：使用 Fire OS 的 Amazon 设备
 
-下载链接：[APKMirror](https://www.apkmirror.com/apk/amazon-mobile-llc/amazon-system-webview/)
+下载链接：[APKMirror](https://www.apkmirror.com/apk/amazon-mobile-llc/amazon-system-webview/) [Uptodown](https://amazon-system-webview.en.uptodown.com/android)
 
 ## AOSP Webview（部分）
 
