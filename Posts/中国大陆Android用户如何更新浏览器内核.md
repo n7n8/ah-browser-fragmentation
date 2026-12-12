@@ -105,19 +105,19 @@ Play 商店链接↓
 
 如果你是 **不方便使用 Google Play** 的小米手机用户，建议使用 PC adb 安装或 Shizuku + InstallerX Revived 的组合（因为不能直接安装系统 apk）
 
-1. PC adb 安装
+#### PC adb 安装
 
-   Android SDK Platform-Tools 下载链接：
+Android SDK Platform-Tools 下载链接：
    
-   [Windows](https://dl.google.com/android/repository/platform-tools-latest-windows.zip) [Linux](https://dl.google.com/android/repository/platform-tools-latest-linux.zip) [Mac](https://dl.google.com/android/repository/platform-tools-latest-darwin.zip)
+[Windows](https://dl.google.com/android/repository/platform-tools-latest-windows.zip) [Linux](https://dl.google.com/android/repository/platform-tools-latest-linux.zip) [Mac](https://dl.google.com/android/repository/platform-tools-latest-darwin.zip)
 
-   adb安装命令（如果使用 PowerShell，或 Linux、Mac 的终端，所有 `adb` 都要替换成 `./adb`）：
+adb安装命令（如果使用 PowerShell，或 Linux、Mac 的终端，所有 `adb` 都要替换成 `./adb`）：
    
-   ```
-   adb install <APK文件路径>
-   ```
+```
+adb install <APK文件路径>
+```
    
-2. Shizuku + InstallerX Revived 组合
+#### Shizuku + InstallerX Revived 组合
 
 > [!IMPORTANT]
 >
