@@ -24,7 +24,9 @@
 
 配置开发者选项教程：[全球站](https://developer.android.com/studio/debug/dev-options?hl=zh-cn) [CN站](https://developer.android.google.cn/studio/debug/dev-options?hl=zh-cn)
 
-1. 在“开发者选项”中，点击“WebView 实现”。如果列表中有“Android System Webview”选项，说明有极大概率支持Google Webview；华为（非鸿蒙5+）手机可能只有“Huawei Webview”；如果只有“Hihonor Webview”，我的教程也救不了你😅
+现在的大多数中国大陆 Android 手机支持 Google Webview；华为（非鸿蒙5+）手机可能只有“Huawei Webview”；如果是部分荣耀低端机型，只有“Hihonor Webview”，我的教程也救不了你😅
+
+1. 在“开发者选项”中点击“WebView 实现”。
 
 2. 安装 <img src="https://github.com/LibChecker/tgbot/blob/37ec2548775dc7c4ae4545fea44b8b4e9e21ec48/packages/apk-webui/src/assets/icon_round.svg" alt="LibChecker" width="16" />[LibChecker](https://github.com/LibChecker/LibChecker)，确保打开“显示系统应用”，搜索“Webview”。在搜索到的 app 中对照以下的 app 包名。
 
