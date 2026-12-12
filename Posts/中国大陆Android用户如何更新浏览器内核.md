@@ -118,6 +118,8 @@ Play 商店链接↓
    ```
    
 2. Shizuku + InstallerX Revived 组合
+
+   🛑 [RikkaApps/Shizuku](https://github.com/RikkaApps/Shizuku)已经停更，且[在Android 17+出现兼容问题](https://github.com/bugragungoz/shizuqu/blob/main/docs/ANDROID17.md)，需要及时切换至 Fork 版！！！参见 [Shizuku-Configuration](./Shizuku-fork.md)
    
    <img src="https://github.com/rushiranpise/Shizuku-Next/blob/master/docs/logo.png" alt="Shizuku-Next" width="16" /> Shizuku（rushiranpise/Shizuku-Next）下载链接：
 
