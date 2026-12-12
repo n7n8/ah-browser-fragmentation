@@ -117,13 +117,13 @@ adb安装命令（如果使用 PowerShell，或 Linux、Mac 的终端，所有 `
 adb install <APK文件路径>
 ```
    
-#### Shizuku + InstallerX Revived 组合
+#### Shizuku-Next + InstallerX Revived 组合
 
 > [!IMPORTANT]
 >
 > 🛑 [RikkaApps/Shizuku](https://github.com/RikkaApps/Shizuku)已经停更，且[在Android 17+出现兼容问题](https://github.com/bugragungoz/shizuqu/blob/main/docs/ANDROID17.md)，需要及时切换至 Fork 版！！！参见 [Shizuku-Configuration](https://github.com/n7n8/n7n8/blob/main/Shizuku-fork.md)
    
-   <img src="https://github.com/rushiranpise/Shizuku-Next/blob/master/docs/logo.png" alt="Shizuku-Next" width="16" /> Shizuku（rushiranpise/Shizuku-Next）下载链接：
+   <img src="https://github.com/rushiranpise/Shizuku-Next/blob/master/docs/logo.png" alt="Shizuku-Next" width="16" /> rushiranpise/Shizuku-Next 下载链接：
 
    [GitHub](https://github.com/rushiranpise/Shizuku-Next)
 
