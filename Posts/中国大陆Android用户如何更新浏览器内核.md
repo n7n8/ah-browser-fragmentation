@@ -30,7 +30,7 @@
 
 2. 安装 <img src="https://github.com/LibChecker/tgbot/blob/37ec2548775dc7c4ae4545fea44b8b4e9e21ec48/packages/apk-webui/src/assets/icon_round.svg" alt="LibChecker" width="16" /> [LibChecker](https://github.com/LibChecker/LibChecker)，确保打开“显示系统应用”，搜索“Webview”。在搜索到的 app 中对照以下的 app 包名。
 
-3. 如果用 adb，可以输入以下命令，获取当前系统 Webview 信息（Android 7.0 及以上）：
+3. 使用 adb，输入以下命令，获取当前系统 Webview 信息（Android 7.0 及以上）：
 
 ```
 adb shell dumpsys webviewupdate
