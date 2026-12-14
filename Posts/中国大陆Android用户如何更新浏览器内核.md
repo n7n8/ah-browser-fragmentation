@@ -77,7 +77,7 @@ adb shell dumpsys webviewupdate
 
 ```mermaid
 flowchart LR
-    Start([开始安装应用]) --> CheckGP{能否使用<br>Google Play?}
+    Start([开始更新<br>Google Webview]) --> CheckGP{能否使用<br>Google Play?}
     
     CheckGP -- 是 / 优先 --> GP[1. Google Play 商店安装]
     CheckGP -- 否 / 不可用 --> APK[2. APK 直接安装]
