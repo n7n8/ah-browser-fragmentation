@@ -83,10 +83,10 @@ flowchart LR
     CheckGP -- 否 / 不可用 --> dAPK[下载新版 APK]
     
     CheckOS -- 否 / 原生或其他系统 --> APK[2. APK 直接安装] --> End([安装完成])
-    CheckOS -- 是 / 小米系统 --> MIUI[3. MIUI/HyperOS 特殊处理]
+    CheckOS -- 是 / 小米系统 --> MIUI[3. MIUI/HyperOS<br>特殊处理]
     
     GP --> End([安装完成])
-    dAPK --> CheckOS{是否为<br>MIUI / HyperOS?}
+    dAPK --> CheckOS{是否为<br>MIUI/HyperOS?}
     MIUI --> End
 
     %% 样式美化
