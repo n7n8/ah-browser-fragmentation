@@ -160,7 +160,7 @@ adb install <APK文件路径>
 | Android | API | Webview |
 | --- | --- | --- |
 | 5.0-5.1 | 21-22 | [Chromium 95](https://www.apkmirror.com/apk/google-inc/android-system-webview/android-system-webview-95-0-4638-74-release/android-system-webview-95-0-4638-74-8-android-apk-download/) |
-| 6.0 | 23 | [Chromium 106](https://www.apkmirror.com/apk/google-inc/android-system-webview/android-system-webview-106-0-5249-126-release/) |
+| 6.0 | 23 | [Chromium 106](https://www.apkmirror.com/apk/google-inc/android-system-webview/android-system-webview-106-0-5249-126-release/android-system-webview-106-0-5249-126-2-android-apk-download/) |
 | 7.0-7.1 | 24-25 | [Chromium 119](https://www.apkmirror.com/apk/google-inc/android-system-webview/android-system-webview-119-0-6045-194-release/android-system-webview-119-0-6045-194-7-android-apk-download/) |
 | 8.0-9 | 26-28 | [Chromium 138](https://www.apkmirror.com/apk/google-inc/android-system-webview/android-system-webview-138-0-7204-181-release/android-system-webview-138-0-7204-181-5-android-apk-download/) |
 
