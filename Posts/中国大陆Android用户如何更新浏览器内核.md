@@ -80,14 +80,14 @@ flowchart LR
     Start([开始安装应用]) --> CheckGP{能否使用<br>Google Play?}
     
     CheckGP -- 是 / 优先 --> GP[1. Google Play 商店安装]
-    CheckGP -- 否 / 不可用 --> CheckOS{是否为<br>MIUI / HyperOS?}
+    CheckGP -- 否 / 不可用 --> APK[2. APK 直接安装]
     
-    CheckOS -- 否 / 原生或其他系统 --> APK[2. APK 直接安装]
+    CheckOS -- 否 / 原生或其他系统 --> End([安装完成])
     CheckOS -- 是 / 小米系统 --> MIUI[3. MIUI/HyperOS 特殊处理]
     
     GP --> End([安装完成])
-    APK --> End
-    MIUI --> APK
+    APK --> CheckOS{是否为<br>MIUI / HyperOS?}
+    MIUI --> End
 
     %% 样式美化
     style GP fill:#e8f5e9,stroke:#4caf50,stroke-width:2px,color:#1b5e20
