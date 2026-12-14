@@ -73,7 +73,7 @@ adb shell dumpsys webviewupdate
 
 > [!NOTE]
 > 
-> 在 2026 年，Google Webview 及 Android Chrome [陆续放弃了 Trichrome Library 架构](./Trichrome%20Library废弃历史概况.md "Trichrome Library废弃历史概况")。因此，本教程的 Google Webview 部分不会再涉及 Trichrome Library。
+> 在 2026 年，Google Webview 及 Android Chrome [陆续放弃了 Trichrome Library 架构](./Trichrome%20Library废弃历史概况.md)。因此，本教程的 Google Webview 部分不会再涉及 Trichrome Library。
 
 ### 优先级流程图
 
@@ -279,7 +279,7 @@ adb install <APK文件路径>
    adb shell pm dump com.android.webview | grep version
    ```
    
-4. 备份原 WebView
+3. 备份原 WebView
 
    ```
    adb shell pm path com.android.webview
@@ -289,7 +289,7 @@ adb install <APK文件路径>
    adb pull /product/app/webview/webview.apk C:\Users\你的用户名\Downloads
    ```
    
-5. 获取写入权限
+4. 获取写入权限
 
    ```
    adb shell
@@ -303,13 +303,13 @@ adb install <APK文件路径>
    mount -o remount,rw,seclabel,relatime /dev/block/dm-1 /product
    ```
    
-6. 删除旧版本
+5. 删除旧版本
 
    ```
    adb shell rm -rf /product/app/webview/webview.apk
    ```
    
-7. 安装新版本
+6. 安装新版本
     
    将新版 WebView（如 webview_106.0.5259.72.apk）放入 U 盘
    
@@ -319,7 +319,7 @@ adb install <APK文件路径>
    adb install webview_106.0.5259.72.apk
    ```
    
-8. 重启设备
+7. 重启设备
 
    ```
    adb reboot
