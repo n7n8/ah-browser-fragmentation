@@ -55,7 +55,7 @@ adb shell dumpsys webviewupdate
     <td>Huawei Webview</td>
   </tr>
   <tr>
-    <td><code>com.amazon.webview</code></td>
+    <td><code>com.amazon.webview.chromium</code></td>
     <td>Amazon Webview</td>
   </tr>
   <tr>
