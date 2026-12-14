@@ -75,6 +75,8 @@ adb shell dumpsys webviewupdate
 > 
 > 在 2026 年，Google Webview 及 Android Chrome [陆续放弃了 Trichrome Library 架构](./Trichrome%20Library废弃历史概况.md "Trichrome Library废弃历史概况")。因此，本教程的 Google Webview 部分不会再涉及 Trichrome Library。
 
+### 优先级流程图
+
 ```mermaid
 flowchart LR
     Start([开始更新<br>Google Webview]) --> CheckGP{能否使用<br>Google Play?}
@@ -95,8 +97,6 @@ flowchart LR
     style dAPK fill:#e3f2fd,stroke:#2196f3,stroke-width:2px,color:#0d47a1
     style MIUI fill:#fff3e0,stroke:#ff9800,stroke-width:2px,color:#e65100
 ```
-
-优先级：Google Play → apk 直接安装 → MIUI/HyperOS特殊处理
 
 ### Google Play
 
