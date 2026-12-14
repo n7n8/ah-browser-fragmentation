@@ -124,7 +124,7 @@ Play 商店链接↓
 > 
 > 需要在“开发者设置”中打开 `USB 调试`，并且打开 `USB调试（安全设置）`、`USB安装`
 
-如果你是 **不方便使用 Google Play** 的小米手机用户，建议使用 PC adb 安装或 Shizuku + InstallerX Revived 的组合（因为不能直接安装系统 apk）
+如果你是 **不方便使用 Google Play** 的小米手机用户，建议使用 PC adb 安装或 Shizuku + InstallerX Revived 的组合（因为在 HyperOS 上更新或安装系统应用时，系统要求“安装者”必须也是系统应用，导致应用包管理组件（`com.miui.packageinstaller`）不能直接更新系统应用）
 
 #### PC adb 安装
 
