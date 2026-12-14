@@ -80,8 +80,9 @@ adb shell dumpsys webviewupdate
 ```mermaid
 %%{init: {
   "flowchart":{
-    "rankSpacing":20,
-    "nodeSpacing":20
+    "rankSpacing":15,
+    "nodeSpacing":20,
+    "diagramPadding":5
 }
 }}%%
 flowchart TD
