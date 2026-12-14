@@ -157,7 +157,7 @@ adb install <APK文件路径>
 浏览器内核版本（表格内 WebView 版本号可点击，且均为 APKMirror 链接）：
 
 | Android | API | Webview |
-| --- | --- | --- |
+| ------- | --- | ------- |
 | 5.0-5.1 | 21-22 | [Chromium 95](https://www.apkmirror.com/apk/google-inc/android-system-webview/android-system-webview-95-0-4638-74-release/android-system-webview-95-0-4638-74-8-android-apk-download/) |
 | 6.0 | 23 | [Chromium 106](https://www.apkmirror.com/apk/google-inc/android-system-webview/android-system-webview-106-0-5249-126-release/android-system-webview-106-0-5249-126-2-android-apk-download/) |
 | 7.0-7.1 | 24-25 | [Chromium 119](https://www.apkmirror.com/apk/google-inc/android-system-webview/android-system-webview-119-0-6045-194-release/android-system-webview-119-0-6045-194-7-android-apk-download/) |
