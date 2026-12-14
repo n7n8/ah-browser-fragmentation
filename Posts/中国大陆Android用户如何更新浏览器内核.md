@@ -81,11 +81,11 @@ adb shell dumpsys webviewupdate
 flowchart LR
     Start([开始更新<br>Google Webview]) --> CheckGP{能否使用<br>Google Play?}
     
-    CheckGP -- 是 / 优先 --> GP[1. Google Play 商店安装]
+    CheckGP -- 是 / 优先 --> GP[Google Play 商店安装]
     CheckGP -- 否 / 不可用 --> dAPK[下载新版 APK]
     
-    CheckOS -- 否 / 原生或其他系统 --> APK[2. APK 直接安装] --> End([安装完成])
-    CheckOS -- 是 / 小米系统 --> MIUI[3. MIUI/HyperOS<br>特殊处理]
+    CheckOS -- 否 / 原生或其他系统 --> APK[APK 直接安装] --> End([安装完成])
+    CheckOS -- 是 / 小米系统 --> MIUI[MIUI/HyperOS<br>特殊处理]
     
     GP --> End([安装完成])
     dAPK --> CheckOS{是否为<br>MIUI/HyperOS?}
