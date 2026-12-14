@@ -21,7 +21,7 @@ MagicOS初期的荣耀手机、现在的低端荣耀手机（Play、畅玩系列
 
 ### 结论
 
-①**对于预装Google WebView的中国大陆Android设备，其WebView版本与Android版本存在强烈的时间正相关性**。
+①**对于预装Google WebView的中国大陆Android设备，其WebView版本与Android版本存在强烈的时间正相关性**。[^1]
 
 ②虽然新发布的小米/vivo/OPPO/荣耀（荣耀低端机除外）手机均内置Google Webview，但仍有许多存量华为HarmonyOS 4-、荣耀初期手机残存有老Chromium的Huawei Webview、Hihonor Webview，更有无数已停更OTA的手机的Google Webview没有及时更新。
 
@@ -53,3 +53,5 @@ Magisk 模块推荐：[Unlock CN GMS](https://github.com/fei-ke/unlock-cn-gms)
 但是，**你**作为GitHub访客/用户，真的无法直接更新安卓WebView版本吗？可以试试[这个教程](./%E4%B8%AD%E5%9B%BD%E5%A4%A7%E9%99%86Android%E7%94%A8%E6%88%B7%E5%A6%82%E4%BD%95%E6%9B%B4%E6%96%B0%E6%B5%8F%E8%A7%88%E5%99%A8%E5%86%85%E6%A0%B8.md)！
 
 </details>
+
+[^1]: [Android版本-浏览器内核版本兼容性表.md](../Table/Android版本-浏览器内核版本兼容性表.md)
