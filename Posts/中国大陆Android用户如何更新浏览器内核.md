@@ -79,7 +79,7 @@ adb shell dumpsys webviewupdate
 
 ```mermaid
 flowchart TD
-    Start([开始更新 Google Webview]) --> CheckGP{{能否使用<br>Google Play?}}
+    Start([开始更新<br>Google Webview]) --> CheckGP{{能否使用<br>Google Play?}}
 
     CheckGP -- 否 / 不可用 --> dAPK[下载新版 APK] --> CheckOS{{是否为<br>MIUI/HyperOS?}}  
     CheckGP -- 是 / 优先 --> GP[Google Play 商店更新]
