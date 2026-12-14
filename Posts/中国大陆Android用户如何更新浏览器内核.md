@@ -81,7 +81,7 @@ adb shell dumpsys webviewupdate
 flowchart TD
     Start([开始更新<br>Google Webview]) --> CheckGP{能否使用<br>Google Play?}
     
-    CheckGP -- 是 / 优先 --> GP[Google Play 商店安装]
+    CheckGP -- 是 / 优先 --> GP[Google Play 商店更新]
     CheckGP -- 否 / 不可用 --> dAPK[下载新版 APK]
     
     CheckOS -- 否 / 原生或其他系统 --> APK[APK 直接安装] --> End([安装完成])
