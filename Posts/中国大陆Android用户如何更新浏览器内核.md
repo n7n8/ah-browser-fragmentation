@@ -81,7 +81,7 @@ adb shell dumpsys webviewupdate
 flowchart TD
     Start([开始更新 Google Webview]) --> CheckGP{{能否使用<br>Google Play?}}
 
-    CheckGP -- 否 / 不可用 --> dAPK[下载新版 APK] --> CheckOS{是否为<br>MIUI/HyperOS?}  
+    CheckGP -- 否 / 不可用 --> dAPK[下载新版 APK] --> CheckOS{{是否为<br>MIUI/HyperOS?}}  
     CheckGP -- 是 / 优先 --> GP[Google Play 商店更新]
     
     CheckOS -- 否 / 原生或其他系统 --> APK[APK 直接安装]
