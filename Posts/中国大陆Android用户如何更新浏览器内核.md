@@ -78,15 +78,6 @@ adb shell dumpsys webviewupdate
 ### 优先级流程图
 
 ```mermaid
----
-config:{
-  flowchart:{
-    nodeSpacing: 30,
-    rankSpacing: 30,
-    diagramPadding: 6}
-  themeVariables:{
-    fontSize: 14px}}
----
 flowchart TD
     Start([开始更新<br>Google Webview]) --> CheckGP{{能否使用<br>Google Play?}}
 
