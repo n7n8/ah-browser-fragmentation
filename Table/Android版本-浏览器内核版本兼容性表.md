@@ -1,5 +1,5 @@
 | Android | API | Chrome | Firefox | Release-Date | Non-updated Webview |
-| :---: | :---: | :---: | :---: | :---: |
+| :---: | :---: | :---: | :---: | :---: | :---: |
 | 10 | 29 | now | | | |
 | 9 | 28 | | | | |
 | 8.1 | 27 | | | | |
