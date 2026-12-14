@@ -78,6 +78,12 @@ adb shell dumpsys webviewupdate
 ### 优先级流程图
 
 ```mermaid
+%%{init: {
+  "flowchart":{
+    "rankSpacing":20,
+    "nodeSpacing":20
+}
+}}%%
 flowchart TD
     Start([开始更新<br>Google Webview]) --> CheckGP{{能否使用<br>Google Play?}}
 
