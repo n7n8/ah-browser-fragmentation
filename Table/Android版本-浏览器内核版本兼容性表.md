@@ -1,110 +1,20 @@
-<table>
-  <thead>
-    <tr>
-      <th align="center">Android</th>
-      <th align="center">API</th>
-      <th align="center">Chrome</th>
-      <th align="center">Firefox</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <th>10</th>
-      <th>29</th>
-      <th>now</th>
-      <th></th>
-    </tr>
-    <tr>
-      <th>9</th>
-      <th>28</th>
-      <th></th>
-      <th></th>
-    </tr>
-    <tr>
-      <th>8.1</th>
-      <th>27</th>
-      <th></th>
-      <th></th>
-    </tr>
-    <tr>
-      <th>8</th>
-      <th>26</th>
-      <th>138</th>
-      <th>now</th>
-    </tr>
-    <tr>
-      <th>7.1</th>
-      <th>25</th>
-      <th></th>
-      <th></th>
-    </tr>
-    <tr>
-      <th>7.0</th>
-      <th>24</th>
-      <th>119</th>
-      <th></th>
-    </tr>
-    <tr>
-      <th>6.0</th>
-      <th>23</th>
-      <th>106</th>
-      <th></th>
-    </tr>
-    <tr>
-      <th>5.1</th>
-      <th>22</th>
-      <th></th>
-      <th></th>
-    </tr>
-    <tr>
-      <th>5.0</th>
-      <th>21</th>
-      <th>95</th>
-      <th>143</th>
-    </tr>
-    <tr>
-      <th>4.4W</th>
-      <th>20</th>
-      <th></th>
-      <th></th>
-    </tr>
-    <tr>
-      <th>4.4</th>
-      <th>19</th>
-      <th>81</th>
-      <th></th>
-    </tr>
-    <tr>
-      <th>4.3</th>
-      <th>18</th>
-      <th></th>
-      <th></th>
-    </tr>
-    <tr>
-      <th>4.2</th>
-      <th>17</th>
-      <th></th>
-      <th></th>
-    </tr>
-    <tr>
-      <th>4.1</th>
-      <th>16</th>
-      <th>71</th>
-      <th>68</th>
-    </tr>
-    <tr>
-      <th>4.0.3-4.0.4</th>
-      <th>15</th>
-      <th></th>
-      <th></th>
-    </tr>
-    <tr>
-      <th>4.0-4.0.2</th>
-      <th>14</th>
-      <th>42</th>
-      <th>55</th>
-    </tr>
-  </tbody>
-</table>
+| Android | API | Chrome | Firefox |
+| :---: | :---: | :---: | :---: |
+| 10 | 29 | now | |
+| 9 | 28 | | |
+| 8.1 | 27 | | |
+| 8 | 26 | 138 | now |
+| 7.1 | 25 | | |
+| 7.0 | 24 | 119 | |
+| 6.0 | 23 | 106 | |
+| 5.1 | 22 | | |
+| 5.0 | 21 | 95 | 143 |
+| 4.4W | 20 | | |
+| 4.4 | 19 | 81 | |
+| 4.3 | 18 | | |
+| 4.2 | 17 | | |
+| 4.1 | 16 | 71 | 68 |
+| 4.0.3-4.0.4 | 15 | | |
+| 4.0-4.0.2 | 14 | 42 | 55 |
 
 注：空白以下方数据为准
