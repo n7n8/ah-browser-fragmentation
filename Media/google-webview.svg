@@ -13,7 +13,7 @@
   </defs>
 
   <!-- 白色底：GitHub 暗色模式下也可读 -->
-  <rect x="0.75" y="0.75" width="418.5" height="396.5" rx="10" fill="#fff" stroke="#e0e0e0" stroke-width="1.5"/>
+  <!-- rect x="0.75" y="0.75" width="418.5" height="396.5" rx="10" fill="#fff" stroke="#e0e0e0" stroke-width="1.5"/ -->
 
   <!-- 连线 -->
   <path class="l" d="M242,56 V69" marker-end="url(#a)"/>
