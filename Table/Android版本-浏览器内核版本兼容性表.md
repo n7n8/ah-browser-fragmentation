@@ -35,3 +35,4 @@
 2. “Non-updated Webview”有两个含义：
    1. Android 5.0 及以上版本：“Release-Date”当天对应的稳定版 Chrome 版本
    2. Android 4.4W 及以下版本：系统内置的系统 Webview 内核版本
+3. Chrome 这一列指该 Android 版本可支持的最高 Chrome 版本，不是发布时间同期版本。（Firefox 这一列同理）
