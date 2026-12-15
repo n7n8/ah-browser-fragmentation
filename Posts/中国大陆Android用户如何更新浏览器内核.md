@@ -10,9 +10,16 @@
 
 # 系统Webview更新
 
-| :---: | :---: |
-| <img src="../Media/Android%20System%20WebView.png" width="50" alt="Android System Webview"> | <img src="../Media/HuaweiWebview.png" width="50" alt="Huawei Webview"> |
-| <sup>Google Webview</sup> | <sup>Huawei Webview</sup> |
+<table>
+  <tr>
+    <td align="center"><img src="../Media/Android%20System%20WebView.png" width="50" alt="Android System Webview"></td>
+    <td align="center"><img src="../Media/HuaweiWebview.png" width="50" alt="Huawei Webview"></td>
+  </tr>
+  <tr>
+    <td align="center"><sup>Google Webview</sup></td>
+    <td align="center"><sup>Huawei Webview</sup></td>
+  </tr>
+</table>
 
 <p align="center">
    <img src="../Media/Android%20System%20WebView.png" width="50" alt="Android System Webview">
