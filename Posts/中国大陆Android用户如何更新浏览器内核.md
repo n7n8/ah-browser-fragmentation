@@ -77,6 +77,8 @@ adb shell dumpsys webviewupdate
 
 ### 优先级流程图
 
+![Google Webview](../Media/google-webview.svg)
+
 ```mermaid
 flowchart TD
     Start([开始更新<br>Google Webview]) --> CheckGP{{能否使用<br>Google Play?}}
