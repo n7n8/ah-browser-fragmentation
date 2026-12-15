@@ -39,7 +39,7 @@ adb shell dumpsys webviewupdate
 <sub>系统 Webview - 包名对照表</sub>
 
 | 包名 | 对应 Webview |
-| :--- | :--- |
+| --- | --- |
 | `com.google.android.webview` | Google&nbsp;Webview |
 | `com.huawei.webview` | Huawei&nbsp;Webview |
 | `com.amazon.webview.chromium` | Amazon&nbsp;Webview |
