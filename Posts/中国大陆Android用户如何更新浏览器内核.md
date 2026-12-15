@@ -48,23 +48,23 @@ adb shell dumpsys webviewupdate
   </tr>
   <tr>
     <td><code>com.google.android.webview</code></td>
-    <td>Google Webview</td>
+    <td>Google&nbsp;Webview</td>
   </tr>
   <tr>
     <td><code>com.huawei.webview</code></td>
-    <td>Huawei Webview</td>
+    <td>Huawei&nbsp;Webview</td>
   </tr>
   <tr>
     <td><code>com.amazon.webview.chromium</code></td>
-    <td>Amazon Webview</td>
+    <td>Amazon&nbsp;Webview</td>
   </tr>
   <tr>
     <td><code>com.android.webview</code></td>
-    <td>AOSP Webview</td>
+    <td>AOSP&nbsp;Webview</td>
   </tr>
   <tr>
     <td><code>com.hihonor.webview</code></td>
-    <td>Hihonor Webview</td>
+    <td>Hihonor&nbsp;Webview</td>
   </tr>
 </table>
 </div>
