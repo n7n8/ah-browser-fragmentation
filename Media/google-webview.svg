@@ -1,90 +1,77 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="680" viewBox="0 0 900 680">
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="398" viewBox="0 0 420 398" role="img" aria-label="Google WebView 更新流程">
+  <title>Google WebView 更新流程</title>
+  <style>
+    text{font-family:'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',Helvetica,Arial,sans-serif;text-anchor:middle}
+    .n{font-size:13px}
+    .e{font-size:11px;fill:#555}
+    .l{stroke:#555;stroke-width:1.5;fill:none;stroke-linecap:round}
+  </style>
   <defs>
-    <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto">
-      <path d="M0,0 L0,6 L9,3 z" fill="#555"/>
+    <marker id="a" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0 L8,4 L0,8 Z" fill="#555"/>
     </marker>
-    <style>
-      .text {
-        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Microsoft YaHei", sans-serif;
-        font-size: 15px;
-        fill: #222;
-        text-anchor: middle;
-        dominant-baseline: middle;
-      }
-      .label {
-        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Microsoft YaHei", sans-serif;
-        font-size: 12px;
-        fill: #555;
-        text-anchor: middle;
-      }
-      .line {
-        stroke: #555;
-        stroke-width: 2;
-        fill: none;
-        marker-end: url(#arrow);
-      }
-    </style>
   </defs>
 
-  <rect x="330" y="20" width="240" height="56" rx="10" fill="#f5f5f5" stroke="#607d8b" stroke-width="2"/>
-  <text class="text" x="450" y="48">
-    <tspan x="450" dy="-8">开始更新</tspan>
-    <tspan x="450" dy="20">Google Webview</tspan>
-  </text>
+  <!-- 白色底：GitHub 暗色模式下也可读 -->
+  <rect x="0.75" y="0.75" width="418.5" height="396.5" rx="10" fill="#fff" stroke="#e0e0e0" stroke-width="1.5"/>
 
-  <polygon points="450,103 580,138 450,173 320,138" fill="#fff" stroke="#607d8b" stroke-width="2"/>
-  <text class="text" x="450" y="138">
-    <tspan x="450" dy="-8">能否使用</tspan>
-    <tspan x="450" dy="20">Google Play?</tspan>
-  </text>
+  <!-- 连线 -->
+  <path class="l" d="M242,56 V69" marker-end="url(#a)"/>
+  <path class="l" d="M242,118 V126"/>
+  <path class="l" d="M242,126 H145 V153" marker-end="url(#a)"/>
+  <path class="l" d="M242,126 H340 V153" marker-end="url(#a)"/>
+  <path class="l" d="M145,184 V199" marker-end="url(#a)"/>
+  <path class="l" d="M145,248 V256"/>
+  <path class="l" d="M145,256 H80 V285" marker-end="url(#a)"/>
+  <path class="l" d="M145,256 H210 V285" marker-end="url(#a)"/>
+  <path class="l" d="M80,316 V344 H340 V198"/>
+  <path class="l" d="M210,330 V344"/>
+  <path class="l" d="M210,344 V355" marker-end="url(#a)"/>
 
-  <rect x="70" y="210" width="240" height="56" rx="10" fill="#e3f2fd" stroke="#2196f3" stroke-width="2"/>
-  <text class="text" x="190" y="238">下载新版 APK</text>
+  <!-- 连线标签 -->
+  <rect x="111" y="133" width="68" height="14" rx="3" fill="#fff"/>
+  <text class="e" x="145" y="144">否 / 不可用</text>
+  <rect x="312" y="133" width="56" height="14" rx="3" fill="#fff"/>
+  <text class="e" x="340" y="144">是 / 优先</text>
+  <rect x="24" y="264" width="112" height="14" rx="3" fill="#fff"/>
+  <text class="e" x="80" y="275">否 / 原生或其他系统</text>
+  <rect x="171" y="264" width="78" height="14" rx="3" fill="#fff"/>
+  <text class="e" x="210" y="275">是 / 小米系统</text>
 
-  <rect x="600" y="210" width="220" height="56" rx="10" fill="#e8f5e9" stroke="#4caf50" stroke-width="2"/>
-  <text class="text" x="710" y="238">
-    <tspan x="710" dy="-8">Google Play</tspan>
-    <tspan x="710" dy="20">商店更新</tspan>
-  </text>
+  <!-- Start -->
+  <rect x="170" y="12" width="144" height="44" rx="22" fill="#ECECFF" stroke="#9370DB" stroke-width="1.5"/>
+  <text class="n" x="242" y="31" fill="#333">开始更新</text>
+  <text class="n" x="242" y="47" fill="#333">Google Webview</text>
 
-  <polygon points="190,303 320,338 190,373 60,338" fill="#fff" stroke="#607d8b" stroke-width="2"/>
-  <text class="text" x="190" y="338">
-    <tspan x="190" dy="-8">是否为</tspan>
-    <tspan x="190" dy="20">MIUI/HyperOS?</tspan>
-  </text>
+  <!-- 判断：Google Play -->
+  <polygon points="170,94 184,70 300,70 314,94 300,118 184,118" fill="#ECECFF" stroke="#9370DB" stroke-width="1.5"/>
+  <text class="n" x="242" y="91" fill="#333">能否使用</text>
+  <text class="n" x="242" y="107" fill="#333">Google Play?</text>
 
-  <rect x="20" y="430" width="180" height="56" rx="10" fill="#e3f2fd" stroke="#2196f3" stroke-width="2"/>
-  <text class="text" x="110" y="458">APK 直接安装</text>
+  <!-- 下载新版 APK -->
+  <rect x="89" y="154" width="112" height="30" rx="4" fill="#e3f2fd" stroke="#2196f3" stroke-width="2"/>
+  <text class="n" x="145" y="173.5" fill="#0d47a1">下载新版 APK</text>
 
-  <rect x="250" y="430" width="220" height="56" rx="10" fill="#fff3e0" stroke="#ff9800" stroke-width="2"/>
-  <text class="text" x="360" y="458">
-    <tspan x="360" dy="-8">MIUI/HyperOS</tspan>
-    <tspan x="360" dy="20">特殊处理</tspan>
-  </text>
+  <!-- Google Play 商店更新 -->
+  <rect x="286" y="154" width="108" height="44" rx="4" fill="#e8f5e9" stroke="#4caf50" stroke-width="2"/>
+  <text class="n" x="340" y="173" fill="#1b5e20">Google Play</text>
+  <text class="n" x="340" y="189" fill="#1b5e20">商店更新</text>
 
-  <rect x="330" y="560" width="240" height="56" rx="10" fill="#f5f5f5" stroke="#607d8b" stroke-width="2"/>
-  <text class="text" x="450" y="588">安装完成</text>
+  <!-- 判断：MIUI/HyperOS -->
+  <polygon points="75,224 89,200 201,200 215,224 201,248 89,248" fill="#ECECFF" stroke="#9370DB" stroke-width="1.5"/>
+  <text class="n" x="145" y="221" fill="#333">是否为</text>
+  <text class="n" x="145" y="237" fill="#333">MIUI/HyperOS?</text>
 
-  <line class="line" x1="450" y1="76" x2="450" y2="103"/>
+  <!-- APK 直接安装 -->
+  <rect x="28" y="286" width="104" height="30" rx="4" fill="#e3f2fd" stroke="#2196f3" stroke-width="2"/>
+  <text class="n" x="80" y="305.5" fill="#0d47a1">APK 直接安装</text>
 
-  <path class="line" d="M320,138 C270,138 240,180 190,210"/>
-  <text class="label" x="250" y="168">否 / 不可用</text>
+  <!-- MIUI 特殊处理 -->
+  <rect x="152" y="286" width="116" height="44" rx="4" fill="#fff3e0" stroke="#ff9800" stroke-width="2"/>
+  <text class="n" x="210" y="305" fill="#e65100">MIUI/HyperOS</text>
+  <text class="n" x="210" y="321" fill="#e65100">特殊处理</text>
 
-  <path class="line" d="M580,138 C630,138 710,170 710,210"/>
-  <text class="label" x="650" y="168">是 / 优先</text>
-
-  <line class="line" x1="190" y1="266" x2="190" y2="303"/>
-
-  <path class="line" d="M130,355 C100,390 110,410 110,430"/>
-  <text class="label" x="85" y="392">
-    <tspan x="85">否 / 原生</tspan>
-    <tspan x="85" dy="14">或其他系统</tspan>
-  </text>
-
-  <path class="line" d="M250,355 C310,390 360,410 360,430"/>
-  <text class="label" x="305" y="392">是 / 小米系统</text>
-
-  <path class="line" d="M710,266 C710,430 520,500 520,560"/>
-  <path class="line" d="M110,486 C110,540 260,588 330,588"/>
-  <path class="line" d="M360,486 C360,530 400,545 450,560"/>
+  <!-- End -->
+  <rect x="162" y="356" width="96" height="30" rx="15" fill="#ECECFF" stroke="#9370DB" stroke-width="1.5"/>
+  <text class="n" x="210" y="375.5" fill="#333">安装完成</text>
 </svg>
