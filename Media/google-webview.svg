@@ -29,13 +29,13 @@
   <path class="l" d="M210,344 V355" marker-end="url(#a)"/>
 
   <!-- 连线标签 -->
-  <rect x="111" y="133" width="68" height="14" rx="3" fill="#fff"/>
+  <rect x="111" y="133" width="68" height="14" rx="3" fill="#cccccc"/>
   <text class="e" x="145" y="144">否 / 不可用</text>
-  <rect x="312" y="133" width="56" height="14" rx="3" fill="#fff"/>
+  <rect x="312" y="133" width="56" height="14" rx="3" fill="#cccccc"/>
   <text class="e" x="340" y="144">是 / 优先</text>
-  <rect x="24" y="264" width="112" height="14" rx="3" fill="#fff"/>
+  <rect x="24" y="264" width="112" height="14" rx="3" fill="#cccccc"/>
   <text class="e" x="80" y="275">否 / 原生或其他系统</text>
-  <rect x="171" y="264" width="78" height="14" rx="3" fill="#fff"/>
+  <rect x="171" y="264" width="78" height="14" rx="3" fill="#cccccc"/>
   <text class="e" x="210" y="275">是 / 小米系统</text>
 
   <!-- Start -->
