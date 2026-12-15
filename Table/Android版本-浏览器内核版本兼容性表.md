@@ -1,4 +1,4 @@
-| Android | API | Chrome | Firefox | Release-Date | <span style="white-space: nowrap;">Non-updated Webview</span> |
+| Android | API | Chrome | Firefox | Release-Date | Non-updated Webview |
 | :---: | :---: | :---: | :---: | :---: | :---: |
 | 17 | 37 | | | 2026-6-16 | 149 |
 | 16 | 36 | | | 2025-6-10 | 137 |
