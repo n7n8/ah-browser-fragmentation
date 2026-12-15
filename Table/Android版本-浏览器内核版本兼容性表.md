@@ -29,3 +29,6 @@
 
 注：
 1. Android 4.4W 及以下版本，系统 Webview 内核版本与 Android 版本绑定。
+2. “Non-updated Webview”有两个含义：
+   1. Android 5.0 及以上版本：“Release-Date”当天对应的稳定版 Chrome 版本
+   2. Android 4.4W 及以下版本：系统内置的系统 Webview 内核版本
