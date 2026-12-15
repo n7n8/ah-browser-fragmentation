@@ -36,38 +36,15 @@
 adb shell dumpsys webviewupdate
 ```
 
-<p align="center"><sub>
-   系统 Webview - 包名对照表
-</sub></p>
+<sub>系统 Webview - 包名对照表</sub>
 
-<div align="center">
-<table>
-  <tr>
-    <th>包名</th>
-    <th>对应 Webview</th>
-  </tr>
-  <tr>
-    <td><code>com.google.android.webview</code></td>
-    <td>Google&nbsp;Webview</td>
-  </tr>
-  <tr>
-    <td><code>com.huawei.webview</code></td>
-    <td>Huawei&nbsp;Webview</td>
-  </tr>
-  <tr>
-    <td><code>com.amazon.webview.chromium</code></td>
-    <td>Amazon&nbsp;Webview</td>
-  </tr>
-  <tr>
-    <td><code>com.android.webview</code></td>
-    <td>AOSP&nbsp;Webview</td>
-  </tr>
-  <tr>
-    <td><code>com.hihonor.webview</code></td>
-    <td>Hihonor&nbsp;Webview</td>
-  </tr>
-</table>
-</div>
+| 包名 | 对应 Webview |
+| :--- | :--- |
+| `com.google.android.webview` | Google&nbsp;Webview |
+| `com.huawei.webview` | Huawei&nbsp;Webview |
+| `com.amazon.webview.chromium` | Amazon&nbsp;Webview |
+| `com.android.webview` | AOSP&nbsp;Webview |
+| `com.hihonor.webview` | Hihonor&nbsp;Webview |
 
 ## Google Webview（Android 10+）
 
