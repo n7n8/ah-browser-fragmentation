@@ -21,14 +21,6 @@
   </tr>
 </table>
 
-<p align="center">
-   <img src="../Media/Android%20System%20WebView.png" width="50" alt="Android System Webview">
-   <img src="../Media/HuaweiWebview.png" width="50" alt="Huawei Webview">
-</p>
-<p align="center"><sup>
-   Google Webview | Huawei Webview
-</sup></p>
-
 以下建议有一定动手能力的用户采用。
 
 ## 如何确定你的手机是哪种 Webview？
