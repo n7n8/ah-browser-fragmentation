@@ -1,6 +1,6 @@
 # 浏览器选择
 
-<img src="../Media/EdgeBrowser.avif" alt="Microsoft Edge" width="100">
+<img src="../Media/Microsoft-Edge.svg" alt="Microsoft Edge" width="100">
 
 推荐使用 Microsoft Edge，在中国大陆 Android 应用商店、[Google Play](https://play.google.com/store/apps/details?id=com.microsoft.emmx) 均可下载
 
