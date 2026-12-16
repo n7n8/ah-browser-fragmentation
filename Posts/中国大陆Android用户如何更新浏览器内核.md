@@ -140,6 +140,8 @@ adb install <APK文件路径>
 > 
 > 华为应用商店可能会自动更新 Huawei Webview 至 132 版本，如果安装的是 132 版本，则无需额外操作
 
+apk 版本：132.0.6.309 (25023)
+
 浏览器内核版本：Chromium 132
 
 下载链接：[GitHub](https://github.com/n7n8/ah-browser-fragmentation/releases/tag/Huawei(EMUI))
