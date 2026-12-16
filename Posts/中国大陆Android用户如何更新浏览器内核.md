@@ -207,7 +207,9 @@ Huawei Webview 114 备用下载链接：
 
 下载链接：
 
-[APKMirror](https://www.apkmirror.com/apk/amazon-mobile-llc/amazon-system-webview/) [Uptodown](https://amazon-system-webview.en.uptodown.com/android) [GitHub（JonaNorman/WebViewPackage）](https://github.com/JonaNorman/WebViewPackage#-amazon-webview)
+[APKMirror](https://www.apkmirror.com/apk/amazon-mobile-llc/amazon-system-webview/) [Uptodown](https://amazon-system-webview.en.uptodown.com/android)
+
+[GitHub（JonaNorman/WebViewPackage）](https://github.com/JonaNorman/WebViewPackage#-amazon-webview)
 
 ## AOSP Webview（部分）
 
