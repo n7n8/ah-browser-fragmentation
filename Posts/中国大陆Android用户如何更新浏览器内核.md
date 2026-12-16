@@ -147,7 +147,7 @@ apk 版本：132.0.6.309 (25023)
 下载链接：[GitHub](https://github.com/n7n8/ah-browser-fragmentation/releases/tag/Huawei(EMUI))
 [Telegram](https://t.me/kkdx10/25)
 
-### 更新 Huawei Trichrome Library 的步骤（历史遗留）
+### 排查 Huawei Trichrome Library 的步骤（历史遗留）
 
 > [!WARNING]
 > 
