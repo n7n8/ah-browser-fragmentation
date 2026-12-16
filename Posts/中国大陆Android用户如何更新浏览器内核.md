@@ -138,24 +138,18 @@ adb install <APK文件路径>
 
 > [!NOTE]
 > 
-> 华为应用商店可能会自动更新 Huawei Webview 至 132 版本，如果安装的是 132 版本，就不用操作
+> 华为应用商店可能会自动更新 Huawei Webview 至 132 版本，如果安装的是 132 版本，则无需额外操作
 
 浏览器内核版本：Chromium 132
 
 下载链接：[GitHub](https://github.com/n7n8/ah-browser-fragmentation/releases/tag/Huawei(EMUI))
 [Telegram](https://t.me/kkdx10/25)
 
-> [!IMPORTANT]
-> 
-> 注意：安装新版 Huawei Webview apk 之前，建议先安装新版 Huawei Trichrome Library apk！
-
 > [!WARNING]
 > 
 > versionCode 为 25011、25023 的 `com.huawei.triwebviewlib` 由于 **共享库版本号** 完全相同（170004310），导致多个 Chromium 132 内核的 Huawei Trichrome Library 无法共存！
 
-> Huawei Webview 从 132.0.6.304 (25011) 升级到 132.0.6.309 (25023) 时，需要留意你的手机有没有多余的 Huawei Trichrome Library
-
-更新 Huawei Trichrome Library 的步骤↓
+### 更新 Huawei Trichrome Library 的步骤（历史遗留）
 
 1. 获得 Huawei Webview 的版本
 
