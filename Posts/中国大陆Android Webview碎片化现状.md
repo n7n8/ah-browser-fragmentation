@@ -12,7 +12,7 @@
 EMUI、HarmonyOS 2/3/4 使用Huawei Webview，最高Chromium版本为M132（2026-11仅少量推送），大多数仍在M114。
 
 ### 3. Honor Webview
-MagicOS初期的荣耀手机、现在的低端荣耀手机（Play、畅玩系列）使用Hihonor Webview，最高Chromium版本为M116[参见](https://club.honor.com/cn/thread-29317614-1-1.html)
+MagicOS初期的荣耀手机、现在的低端荣耀手机（Play、畅玩系列）使用Hihonor Webview，最高Chromium版本为M116 [^1]
 
 ### 4. vivo system Webview
 搭载OriginOS的vivo手机可能安装了vivo system Webview，与默认的Google Webview并存（vivo system Webview非默认）
@@ -21,7 +21,7 @@ MagicOS初期的荣耀手机、现在的低端荣耀手机（Play、畅玩系列
 
 ### 结论
 
-①**对于预装Google WebView的中国大陆Android设备，其WebView版本与Android版本存在强烈的时间正相关性**。[^1]
+①**对于预装Google WebView的中国大陆Android设备，其WebView版本与Android版本存在强烈的时间正相关性**。[^2]
 
 ②虽然新发布的小米/vivo/OPPO/荣耀（荣耀低端机除外）手机均内置Google Webview，但仍有许多存量华为HarmonyOS 4-、荣耀初期手机残存有老Chromium的Huawei Webview、Hihonor Webview，更有无数已停更OTA的手机的Google Webview没有及时更新。
 
@@ -54,4 +54,5 @@ Magisk 模块推荐：[Unlock CN GMS](https://github.com/fei-ke/unlock-cn-gms)
 
 </details>
 
-[^1]: [Android版本-浏览器内核版本兼容性表.md](../Table/Android版本-浏览器内核版本兼容性表.md)
+[^1]: [用荣耀手机，告别轻量级浏览器 #android webview #hihonor webview](https://club.honor.com/cn/thread-29317614-1-1.html)
+[^2]: [Android版本-浏览器内核版本兼容性表.md](../Table/Android版本-浏览器内核版本兼容性表.md)
