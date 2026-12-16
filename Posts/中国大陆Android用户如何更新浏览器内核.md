@@ -175,7 +175,9 @@ apk 版本：132.0.6.309 (25023)
 
 4. ~~在文件管理器安装新版 Huawei Trichrome Library~~
 
-## Huawei Webview（Android 7-9）
+## Huawei Webview（Android 5-7）
+
+浏览器内核版本（表格内 WebView 版本号可点击，且均为 APKMirror 链接）：
 
 | Android | API | Webview | Chromium |
 | --- | --- | --- | --- |
@@ -183,9 +185,8 @@ apk 版本：132.0.6.309 (25023)
 | 6.0 | 23 | [14](https://www.apkmirror.com/apk/huawei/huawei-webview-2/huawei-webview-2-14-0-2-309-release/huawei-webview-14-0-2-309-android-apk-download/) | 99 |
 | 7.0-7.1 | 24-25 | [15/114](https://www.apkmirror.com/apk/huawei/huawei-webview-2/huawei-webview-114-0-4-327-release/huawei-webview-114-0-4-327-android-apk-download/) | 114 |
 
-浏览器内核版本：Chromium 114
-
-下载链接：[APKMirror](https://www.apkmirror.com/apk/huawei/huawei-webview-2/huawei-webview-114-0-4-327-release/) [apkz](https://www.apkz.com/app/com.huawei.webview)
+Huawei Webview 114 备用下载链接
+[APKMirror](https://www.apkmirror.com/apk/huawei/huawei-webview-2/huawei-webview-114-0-4-327-release/) [apkz](https://www.apkz.com/app/com.huawei.webview)
 
 ## Hihonor Webview
 
