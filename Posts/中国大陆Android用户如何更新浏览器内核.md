@@ -173,7 +173,7 @@ apk 版本：132.0.6.309 (25023)
    adb shell pm uninstall com.huawei.triwebviewlib_170004310
    ```
 
-4. 在文件管理器安装新版 Huawei Trichrome Library
+4. ~~在文件管理器安装新版 Huawei Trichrome Library~~
 
 ## Huawei Webview（Android 7-9）
 
