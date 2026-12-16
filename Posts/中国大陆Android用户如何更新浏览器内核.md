@@ -128,7 +128,7 @@ adb install <APK文件路径>
 
 备用下载链接：[GitHub](https://github.com/n7n8/ah-browser-fragmentation/releases/tag/Google)
 
-## Huawei Webview
+## Huawei Webview（Android 8+）
 
 > [!NOTE]
 > 
