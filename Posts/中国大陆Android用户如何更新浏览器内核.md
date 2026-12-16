@@ -177,6 +177,12 @@ apk 版本：132.0.6.309 (25023)
 
 ## Huawei Webview（Android 7-9）
 
+| Android | API | Webview | Chromium |
+| --- | --- | --- | --- |
+| 5.0-5.1 | 21-22 | [12](https://www.apkmirror.com/apk/huawei/huawei-webview-2/huawei-webview-2-12-1-2-322-release/huawei-webview-12-1-2-322-android-apk-download/) | 92 |
+| 6.0 | 23 | [14](https://www.apkmirror.com/apk/huawei/huawei-webview-2/huawei-webview-2-14-0-2-309-release/huawei-webview-14-0-2-309-android-apk-download/) | 99 |
+| 7.0-7.1 | 24-25 | [15/114](https://www.apkmirror.com/apk/huawei/huawei-webview-2/huawei-webview-114-0-4-327-release/huawei-webview-114-0-4-327-android-apk-download/) | 114 |
+
 浏览器内核版本：Chromium 114
 
 下载链接：[APKMirror](https://www.apkmirror.com/apk/huawei/huawei-webview-2/huawei-webview-114-0-4-327-release/) [apkz](https://www.apkz.com/app/com.huawei.webview)
