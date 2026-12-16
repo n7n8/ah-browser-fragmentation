@@ -189,6 +189,8 @@ Huawei Webview 114 备用下载链接：
 
 [APKMirror](https://www.apkmirror.com/apk/huawei/huawei-webview-2/huawei-webview-114-0-4-327-release/) [apkz](https://www.apkz.com/app/com.huawei.webview)
 
+[GitHub（JonaNorman/WebViewPackage）](https://github.com/JonaNorman/WebViewPackage#-huawei-webview)
+
 ## Hihonor Webview
 
 > [!NOTE]
