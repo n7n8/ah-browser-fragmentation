@@ -57,7 +57,7 @@ tree/main/
 
 ### Current Browser Compatibility Baseline for Android in Mainland China (For Reference Only)
 
-Note: “Stop adding new supply” refers to at least one of the following: "kernel version has been replaced by a higher version", "new pre-installation has been stopped", "software has been removed from shelves/distribution stopped".
+Note: “Stop adding new supply” refers to at least one of the following: "kernel version has been replaced by a higher version", "new pre-installation has been stopped", "software has been removed from shelves/distribution stopped"; this does not represent the compatibility baseline for Google WebView.
 
 1. Chromium 97 (becoming obsolete)
 
