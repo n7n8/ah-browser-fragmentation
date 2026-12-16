@@ -145,11 +145,11 @@ adb install <APK文件路径>
 下载链接：[GitHub](https://github.com/n7n8/ah-browser-fragmentation/releases/tag/Huawei(EMUI))
 [Telegram](https://t.me/kkdx10/25)
 
+### 更新 Huawei Trichrome Library 的步骤（历史遗留）
+
 > [!WARNING]
 > 
 > versionCode 为 25011、25023 的 `com.huawei.triwebviewlib` 由于 **共享库版本号** 完全相同（170004310），导致多个 Chromium 132 内核的 Huawei Trichrome Library 无法共存！
-
-### 更新 Huawei Trichrome Library 的步骤（历史遗留）
 
 1. 获得 Huawei Webview 的版本
 
