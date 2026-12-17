@@ -20,3 +20,5 @@
 [WebView 知识](https://gitee.com/daybreak166/ViaBrowserCollection/blob/master/cn/baike/webview_about.md) 缺点：高度依赖已经收费的123网盘；推荐的 Shizuku 在 Android 17 有兼容性问题
 
 <!-- <https://appgallery.huawei.com/app/detail?id=com.huawei.hmos.browser> -->
+
+<!-- adb+scrcpy -->
