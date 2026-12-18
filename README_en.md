@@ -59,7 +59,7 @@ tree/main/
 
 Note: “Stop adding new supply” refers to at least one of the following: "kernel version has been replaced by a higher version", "new pre-installation has been stopped", "software has been removed from shelves/distribution stopped"; this does not represent the compatibility baseline for Google WebView.
 
-1. Chromium 97 (becoming obsolete)
+1. Chromium 97 (No more “new supply”)
 
 - [x] Baidu App (time at which new supply ceases: September 2026; updatable)
 - [x] Honor shell browser (time at which new supply ceases: January 2026; for old Honor phones, it is almost "no update capability"—it's not that you cannot install com.honor.browser, but most users won't specifically install an additional browser)
