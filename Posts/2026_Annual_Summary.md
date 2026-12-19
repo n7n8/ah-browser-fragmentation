@@ -24,7 +24,7 @@
 
 Google Webview：由于没有 Google Play 且厂商普遍不重视，更新机制没有决定性变化。目前绝大多数手机还是落后且碎片化严重的“仅随系统更新顺带更新”模式。强烈建议 Google Webview 应该像普通 App 一样，能从应用商店更新
 
-Huawei Webview：存在于HarmonyOS 2/3/4设备，主要版本为Chromium 114。但在2026年，已经存在基于Chromium 132的Huawei Webview，2026年11月已推送至部分存量手机
+Huawei Webview：存在于HarmonyOS 2/3/4设备，主要版本为Chromium 114。但在2026年，已经存在基于Chromium 132的Huawei Webview，2026年11月-12月已推送至部分存量手机
 
 Hihonor Webview：存在于荣耀低端机，已停至Chromium 116，看来荣耀可能已经放弃维护
 
@@ -32,9 +32,9 @@ Hihonor Webview：存在于荣耀低端机，已停至Chromium 116，看来荣�
 
 微信XWeb：目前还是中国大陆Android浏览器内核的标杆。升级轨迹：XWeb 142（2025年末）→XWeb 146（2026-3-16）→XWeb 150（2026-7-13）→XWeb 156（2026-10-28）。但是，微信XWeb内核更新速度显著快于企业微信（仍停留在XWeb 138）；2026年11月，微信Google Play版8.0.80 (3202)的浏览器内核又从“依赖系统Webview”变为“apk内置XWeb 116”
 
-抖音TTWebview：升级轨迹：141（2025年底）→144（约在2026年4月）→147（2026年6月）→150（2026年9月）→154。但时不时出现“TTWebview失效，实际使用系统Webview”现象；抖音内核更新速度显著快于悟空浏览器（Chromium 147）、抖音极速版（Chromium 141）
+抖音TTWebview：升级轨迹：141（2025年底）→144（约在2026年4月）→147（2026年6月）→150（2026年9月）。但时不时出现“TTWebview失效，实际使用系统Webview”现象；抖音内核更新速度显著快于悟空浏览器（Chromium 147）、抖音极速版（Chromium 141）
 
-支付宝AlipayWebview：从2026年年初就停留在Chromium 126；在2026年11月-12月，内核版本从Chromium 126升级至Chromium 151（但每月有更新补丁）
+支付宝AlipayWebview：从2026年年初就停留在Chromium 126；在2026年11月-12月，内核版本从Chromium 126升级至Chromium 151（每月有更新补丁）
 
 其它：小红书使用R1内核，版本为Chromium 124；拼多多使用Meco内核，版本为Chromium 134；快手使用KsWebview内核，版本为Chromium 121
 
@@ -60,7 +60,7 @@ OPPO浏览器：停留在Chromium 115
 
 ### （4）第三方浏览器
 
-X5内核：以QQ浏览器为代表。2026年停留在Chromium 121（但每月有更新补丁），且QQ浏览器内核升级速度比搜狗浏览器优先大约1个月。但在X5的月度更新间隙，出现“X5失效，实际使用系统Webview”现象；搜狗浏览器偶发“User-Agent出现Chromium 66”事故
+X5内核：以QQ浏览器为代表。2026年停留在Chromium 121（每月有更新补丁），且QQ浏览器内核升级速度比搜狗浏览器优先大约1个月。但在X5的月度更新间隙，出现“X5失效，实际使用系统Webview”现象；搜狗浏览器偶发“User-Agent出现Chromium 66”事故
 
 U4内核：以夸克浏览器为代表。在年初从Chromium 123升级至Chromium 144（但夸克浏览器内核升级速度快于UC浏览器，UC浏览器仍停留在Chromium 123）
 
