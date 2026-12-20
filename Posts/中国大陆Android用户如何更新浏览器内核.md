@@ -217,7 +217,8 @@ Huawei Webview 114 备用下载链接：
 
 ### LineageOS Webview 下载链接
 
-[APKMirror](https://www.apkmirror.com/apk/lineageos/android-system-webview-2/) [Huang1111网盘（版本较旧，适合旧系统）](https://pan.huang1111.cn/s/O7VyHL?path=%2Fcom.android.webview)
+- [APKMirror](https://www.apkmirror.com/apk/lineageos/android-system-webview-2/)
+- [Huang1111网盘（版本较旧，适合旧系统）](https://pan.huang1111.cn/s/O7VyHL?path=%2Fcom.android.webview)
 
 ### Root权限升级方式（适用于部分电视盒子）
 
