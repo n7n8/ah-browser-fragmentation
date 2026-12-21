@@ -6,7 +6,7 @@
 
 备用下载链接：
 
-- [官网 (CN)](https://edgemobiledownload.chinacloudsites.cn/EdgeDownloader)
+- [微软中国 Azure 直链](https://edgemobiledownload.chinacloudsites.cn/EdgeDownloader)
 - [小米应用商店](https://m.app.mi.com/details?id=com.microsoft.emmx)
 - [联想应用商店](https://3g.lenovomm.com/redsea/com.microsoft.emmx)
 - [应用宝](https://a.app.qq.com/o/simple.jsp?pkgname=com.microsoft.emmx)
