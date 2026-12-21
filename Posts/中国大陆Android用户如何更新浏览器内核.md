@@ -191,9 +191,9 @@ apk 版本：132.0.6.309 (25023)
 
 Huawei Webview 114 备用下载链接：
 
-[APKMirror](https://www.apkmirror.com/apk/huawei/huawei-webview-2/huawei-webview-114-0-4-327-release/) [apkz](https://www.apkz.com/app/com.huawei.webview)
-
-[GitHub（JonaNorman/WebViewPackage）](https://github.com/JonaNorman/WebViewPackage#-huawei-webview)
+- [APKMirror](https://www.apkmirror.com/apk/huawei/huawei-webview-2/huawei-webview-114-0-4-327-release/)
+- [apkz](https://www.apkz.com/app/com.huawei.webview)
+- [GitHub（JonaNorman/WebViewPackage）](https://github.com/JonaNorman/WebViewPackage#-huawei-webview)
 
 ## Hihonor Webview
 
@@ -213,9 +213,9 @@ Huawei Webview 114 备用下载链接：
 
 下载链接：
 
-[APKMirror](https://www.apkmirror.com/apk/amazon-mobile-llc/amazon-system-webview/) [Uptodown](https://amazon-system-webview.en.uptodown.com/android)
-
-[GitHub（JonaNorman/WebViewPackage）](https://github.com/JonaNorman/WebViewPackage#-amazon-webview)
+- [APKMirror](https://www.apkmirror.com/apk/amazon-mobile-llc/amazon-system-webview/)
+- [Uptodown](https://amazon-system-webview.en.uptodown.com/android)
+- [GitHub（JonaNorman/WebViewPackage）](https://github.com/JonaNorman/WebViewPackage#-amazon-webview)
 
 ## AOSP Webview（部分）
 
