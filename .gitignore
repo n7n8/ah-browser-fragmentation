@@ -1,0 +1,65 @@
+# ==========================================
+# 1. 操作系统级垃圾 (万恶之源)
+# ==========================================
+# macOS 目录图标和布局缓存 (绝对不要传)
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+._*
+
+# Windows 缩略图和系统配置
+Thumbs.db
+ehthumbs.db
+desktop.ini
+$RECYCLE.BIN/
+
+# ==========================================
+# 2. Markdown / 笔记编辑器专属垃圾 (核心痛点)
+# ==========================================
+# Obsidian (极客最爱，但也最容易产生无意义Commit)
+# 必须忽略 workspace，否则每次切换标签页都会触发 Git 变更！
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache
+.obsidian/plugins/   # 个人插件不同步
+.obsidian/themes/    # 个人主题不同步
+
+# Typora (国内极客标配)
+*.typora
+~$*                  # Typora 产生的临时锁定文件
+
+# VS Code (如果偶尔用 VS Code 编辑 JSON)
+.vscode/
+*.code-workspace
+
+# JetBrains (如果用 IDEA 等看 JSON 数据)
+.idea/
+
+# 其他小众 Markdown 编辑器
+*.swp                # Vim
+*.swo
+*~                   # Emacs / Linux 备份文件
+*.bak
+*.orig
+*.tmp
+*.temp
+*.log
+
+# ==========================================
+# 3. 数据处理与构建产物 (如果作者写了脚本处理 JSON)
+# ==========================================
+# 假设作者用 Python 脚本清洗数据：
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.env
+.venv/
+venv/
+
+# 假设作者用 Node.js 写爬虫抓 Chromium 版本：
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
