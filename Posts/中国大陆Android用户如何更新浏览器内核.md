@@ -6,7 +6,11 @@
 
 备用下载链接：
 
-[官网 (CN)](https://edgemobiledownload.chinacloudsites.cn/EdgeDownloader) [应用宝](https://a.app.qq.com/o/simple.jsp?pkgname=com.microsoft.emmx) [小米应用商店](https://m.app.mi.com/details?id=com.microsoft.emmx) [联想应用商店](https://3g.lenovomm.com/redsea/com.microsoft.emmx) [豌豆荚](https://m.wandoujia.com/apps/7672441)
+- [官网 (CN)](https://edgemobiledownload.chinacloudsites.cn/EdgeDownloader)
+- [小米应用商店](https://m.app.mi.com/details?id=com.microsoft.emmx)
+- [联想应用商店](https://3g.lenovomm.com/redsea/com.microsoft.emmx)
+- [应用宝](https://a.app.qq.com/o/simple.jsp?pkgname=com.microsoft.emmx)
+- [豌豆荚](https://m.wandoujia.com/apps/7672441)
 
 # 系统Webview更新
 
