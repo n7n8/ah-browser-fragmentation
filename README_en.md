@@ -40,6 +40,8 @@ tree/main/
 │    └── 20##_Annual_Summary.md
 ├── TL;DR/
 └── Media/
+　    ├── ***.svg
+　    └── ***.png
 ```
 
 *   **`2026/`**:
