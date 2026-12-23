@@ -29,7 +29,7 @@ More importantly, these statistics almost completely ignore the fragmentation of
 ### 📂 Directory Structure and Design Notes
 
 ```
-tree/main/
+main/
 ├── 20##/
 │    ├── 20##.##.##.md
 │    └── data_20##.json
