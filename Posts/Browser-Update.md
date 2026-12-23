@@ -1,6 +1,7 @@
 - <img src="../Media/chrome-logo.svg" alt="Chrome" width="16"> Google Chrome
    - [Google Play](https://play.google.com/store/apps/details?id=com.android.chrome)
    - [小米应用商店（151.0.7922.71）](https://m.app.mi.com/details?id=com.android.chrome)
+   - [应用宝](https://a.app.qq.com/o/simple.jsp?pkgname=com.android.chrome)
 - <img src="../Media/Microsoft-Edge.svg" alt="Edge" width="16"> Microsoft Edge
    - [Google Play](https://play.google.com/store/apps/details?id=com.microsoft.emmx)
    - [微软中国 Azure 直链](https://edgemobiledownload.chinacloudsites.cn/EdgeDownloader)
