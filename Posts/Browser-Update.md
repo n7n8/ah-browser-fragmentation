@@ -5,3 +5,6 @@
    - [联想应用商店](https://3g.lenovomm.com/redsea/com.microsoft.emmx)
    - [应用宝](https://a.app.qq.com/o/simple.jsp?pkgname=com.microsoft.emmx)
    - [豌豆荚](https://m.wandoujia.com/apps/7672441)
+- Mozilla Firefox
+   - [Google Play](https://play.google.com/store/apps/details?id=org.mozilla.firefox)
+   - [Mozilla 下载服务器](https://ftp.mozilla.org/pub/fenix/releases/)
