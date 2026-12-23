@@ -1,3 +1,5 @@
+- Google Chrome
+   - [Google Play](https://play.google.com/store/apps/details?id=com.android.chrome)
 - <img src="../Media/Microsoft-Edge.svg" alt="Microsoft Edge" width="16"> Microsoft Edge
    - [Google Play](https://play.google.com/store/apps/details?id=com.microsoft.emmx)
    - [微软中国 Azure 直链](https://edgemobiledownload.chinacloudsites.cn/EdgeDownloader)
