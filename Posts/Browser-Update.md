@@ -10,3 +10,4 @@
 - Mozilla Firefox
    - [Google Play](https://play.google.com/store/apps/details?id=org.mozilla.firefox)
    - [Mozilla 下载服务器](https://ftp.mozilla.org/pub/fenix/releases/)
+   - [scavin/Firefox-latest-releases](https://firefox.meiyongxia.com/)
