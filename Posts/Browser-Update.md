@@ -13,9 +13,9 @@
    - [联想应用商店](https://3g.lenovomm.com/redsea/com.microsoft.emmx)
    - [应用宝](https://a.app.qq.com/o/simple.jsp?pkgname=com.microsoft.emmx)
    - [豌豆荚](https://m.wandoujia.com/apps/7672441)
-- <img src="../Media/Microsoft_Edge_Canary_Logo.svg" alt="Edge Canary" width="16"> Microsoft Edge Canary - 支持通过 `.crx` 安装扩展
+- <img src="../Media/Microsoft_Edge_Canary_Logo.svg" alt="Edge Canary" width="16"> Microsoft Edge Canary - 支持通过 `.crx` 安装插件
    - [Google Play](https://play.google.com/store/apps/details?id=com.microsoft.emmx.canary)
-- <img src="../Media/Firefox_logo.svg" alt="Firefox" width="16"> Mozilla Firefox
+- <img src="../Media/Firefox_logo.svg" alt="Firefox" width="16"> Mozilla Firefox - 支持插件（[Firefox Add-ons]）(https://addons.mozilla.org/en-US/firefox/)
    - [Google Play](https://play.google.com/store/apps/details?id=org.mozilla.firefox)
    - [Mozilla 下载服务器](https://ftp.mozilla.org/pub/fenix/releases/)
    - [scavin/Firefox-latest-releases](https://firefox.meiyongxia.com/)
