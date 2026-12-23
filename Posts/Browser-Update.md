@@ -1,4 +1,4 @@
-<img src="../Media/Microsoft-Edge.svg" alt="Microsoft Edge" width="12"> Microsoft Edge
+<img src="../Media/Microsoft-Edge.svg" alt="Microsoft Edge" width="16"> Microsoft Edge
 
 下载链接：
 
