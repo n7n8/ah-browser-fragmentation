@@ -1,4 +1,4 @@
-## 核心浏览器
+## Android 核心浏览器
 
 - <img src="../Media/chrome-logo.svg" alt="Chrome" width="16"> Google Chrome - 不支持插件
    - [Google Play](https://play.google.com/store/apps/details?id=com.android.chrome)
