@@ -18,5 +18,6 @@
    - [Google Play](https://play.google.com/store/apps/details?id=com.microsoft.emmx.canary)
 - <img src="../Media/Firefox_logo.svg" alt="Firefox" width="16"> Mozilla Firefox - 支持插件（[Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/)）
    - [Google Play](https://play.google.com/store/apps/details?id=org.mozilla.firefox)
+   - 下载 [出境易](https://www.chujingapp.com/) 搜索“Firefox”
    - [Mozilla 下载服务器](https://ftp.mozilla.org/pub/fenix/releases/)
    - [scavin/Firefox-latest-releases](https://firefox.meiyongxia.com/)
