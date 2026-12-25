@@ -4,6 +4,7 @@
    - [Google Play](https://play.google.com/store/apps/details?id=com.android.chrome)
    - [APKMirror](https://www.apkmirror.com/apk/google-inc/chrome/)
    - 下载 [出境易](https://www.chujingapp.com/) 搜索“Chrome”
+     旧版（不推荐）：
    - [TechSpot（138.0.7204.179）](https://www.techspot.com/downloads/4718-google-chrome.html)
    - [小米应用商店（151.0.7922.71）](https://m.app.mi.com/details?id=com.android.chrome)
    - [应用宝（138.0.7204.45）](https://a.app.qq.com/o/simple.jsp?pkgname=com.android.chrome)
