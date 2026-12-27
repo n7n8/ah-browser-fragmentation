@@ -124,7 +124,7 @@ adb install <APK文件路径>
 
 ## Google Webview（Android 5-9）
 
-浏览器内核版本（表格内 WebView 版本号可点击，且均为 APKMirror 链接）：
+浏览器内核版本（中国移动云盘需登录且开启“电脑模式”）：
 
 | Android | API | Webview | APKMirror |
 | --- | --- | --- | --- |
