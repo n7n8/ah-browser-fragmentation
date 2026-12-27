@@ -110,11 +110,13 @@ adb install <APK文件路径>
 <img src="https://github.com/rushiranpise/Shizuku-Next/blob/master/docs/logo.png" alt="Shizuku-Next" width="16" /> rushiranpise/Shizuku-Next 下载链接：
 
 - [GitHub](https://github.com/rushiranpise/Shizuku-Next)
-- [中国移动云盘（需登录且开启“电脑模式”）](https://yun.139.com/shareweb/#/w/i/2zZhqC8zo4Tdz)
+- [中国移动云盘（需登录且开启“电脑模式”）(2329)](https://yun.139.com/shareweb/#/w/i/2zZhqC8zo4Tdz)
 
 <img src="https://wxxsfxyzm.github.io/InstallerX-Revived-Website/ic_launcher.svg" alt="InstallerX Revived" width="16" /> InstallerX Revived 下载链接：
 
-[GitHub](https://github.com/wxxsfxyzm/InstallerX-Revived) [Telegram](https://t.me/installerx_revived)
+- [GitHub](https://github.com/wxxsfxyzm/InstallerX-Revived)
+- [Telegram](https://t.me/installerx_revived)
+- [中国移动云盘（需登录且开启“电脑模式”）(26.09)](https://yun.139.com/shareweb/#/w/i/2zZhqC8zo9Scm)
 
 对于小米手机用户，InstallerX Revived的Shizuku权限设置好后，建议在文件管理app中，长按apk文件，点击“分享-InstallerX Revived”进行安装
 
