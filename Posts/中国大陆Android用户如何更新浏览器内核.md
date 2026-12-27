@@ -163,7 +163,7 @@ apk 版本：`132.0.6.309 (25023)`
 
 > [!WARNING]
 > 
-> versionCode 为 25011、25023 的 `com.huawei.triwebviewlib` 由于 **共享库版本号** 完全相同（170004310），导致多个 Chromium 132 内核的 Huawei Trichrome Library 无法共存
+> versionCode 为 `25011`、`25023` 的 `com.huawei.triwebviewlib` 由于 **共享库版本号** 完全相同 (`170004310`)，导致多个 Chromium 132 内核的 Huawei Trichrome Library 无法共存
 >
 > 现在已经存在不依赖 Huawei Trichrome Library 的 132 版本 Huawei Webview，版本号为 `132.0.6.309 (25023)`
 
