@@ -106,17 +106,17 @@ adb install <APK文件路径>
 > [!IMPORTANT]
 >
 > 🛑 [RikkaApps/Shizuku](https://github.com/RikkaApps/Shizuku)已经停更，且[在Android 17+出现兼容问题](https://github.com/bugragungoz/shizuqu/blob/main/docs/ANDROID17.md)，需要及时切换至 Fork 版！！！参见 [Shizuku-Configuration](https://github.com/n7n8/n7n8/blob/main/Shizuku-fork.md)
-   
-   <img src="https://github.com/rushiranpise/Shizuku-Next/blob/master/docs/logo.png" alt="Shizuku-Next" width="16" /> rushiranpise/Shizuku-Next 下载链接：
 
-   - [GitHub](https://github.com/rushiranpise/Shizuku-Next)
-   - [中国移动云盘（需登录且开启“电脑模式”）](https://yun.139.com/shareweb/#/w/i/2zZhqC8zo4Tdz)
+<img src="https://github.com/rushiranpise/Shizuku-Next/blob/master/docs/logo.png" alt="Shizuku-Next" width="16" /> rushiranpise/Shizuku-Next 下载链接：
 
-   <img src="https://wxxsfxyzm.github.io/InstallerX-Revived-Website/ic_launcher.svg" alt="InstallerX Revived" width="16" /> InstallerX Revived 下载链接：
+- [GitHub](https://github.com/rushiranpise/Shizuku-Next)
+- [中国移动云盘（需登录且开启“电脑模式”）](https://yun.139.com/shareweb/#/w/i/2zZhqC8zo4Tdz)
 
-   [GitHub](https://github.com/wxxsfxyzm/InstallerX-Revived) [Telegram](https://t.me/installerx_revived)
+<img src="https://wxxsfxyzm.github.io/InstallerX-Revived-Website/ic_launcher.svg" alt="InstallerX Revived" width="16" /> InstallerX Revived 下载链接：
 
-   对于小米手机用户，InstallerX Revived的Shizuku权限设置好后，建议在文件管理app中，长按apk文件，点击“分享-InstallerX Revived”进行安装
+[GitHub](https://github.com/wxxsfxyzm/InstallerX-Revived) [Telegram](https://t.me/installerx_revived)
+
+对于小米手机用户，InstallerX Revived的Shizuku权限设置好后，建议在文件管理app中，长按apk文件，点击“分享-InstallerX Revived”进行安装
 
 ## Google Webview（Android 5-9）
 
