@@ -147,9 +147,7 @@ adb install <APK文件路径>
 > 
 > 适用范围：不内置 GMS 框架、搭载 EMUI 或 HarmonyOS 2/3/4 的华为手机
 >
-> HarmonyOS 5+ 的卓易通容器无法更新
-> 
-> HarmonyOS 2/3/4 的华为应用市场可能会自动更新 Huawei Webview 至 132 版本，如果安装的是 132 版本，则无需额外操作
+> HarmonyOS 5+ 的卓易通容器无法更新 Huawei Webview；HarmonyOS 2/3/4 的华为应用市场可能会自动更新 Huawei Webview 至 132 版本，如果安装的是 132 版本，则无需额外操作
 
 apk 版本：`132.0.6.309 (25023)`
 
