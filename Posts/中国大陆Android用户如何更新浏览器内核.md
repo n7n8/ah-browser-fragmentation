@@ -119,6 +119,7 @@ adb install <APK文件路径>
 
 - [GitHub](https://github.com/wxxsfxyzm/InstallerX-Revived)
 - [Telegram](https://t.me/installerx_revived)
+   - Username: installerx_revived
 - [中国移动云盘（需登录且开启“电脑模式”）](https://yun.139.com/shareweb/#/w/i/2zZhqC8zo9Scm)
    - 版本号：26.09 (1553)
 
@@ -159,6 +160,7 @@ apk 版本：132.0.6.309 (25023)
 下载链接：
 - [GitHub](https://github.com/n7n8/ah-browser-fragmentation/releases/tag/Huawei(EMUI))
 - [Telegram](https://t.me/kkdx10/47)
+   - Username: kkdx10
 - [中国移动云盘（需登录且开启“电脑模式”）](https://yun.139.com/shareweb/#/w/i/2zZhqZa9bPn14)
 
 ### 排查 Huawei Trichrome Library 的步骤（历史遗留）
