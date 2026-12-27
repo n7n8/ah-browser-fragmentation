@@ -124,7 +124,7 @@ adb install <APK文件路径>
 
 ## Google Webview（Android 5-9）
 
-浏览器内核版本（中国移动云盘需登录且开启“电脑模式”）：
+浏览器内核版本：
 
 | Android | API | Webview | APKMirror |
 | --- | --- | --- | --- |
@@ -133,7 +133,7 @@ adb install <APK文件路径>
 | 7.0-7.1 | 24-25 | 119 | [链接](https://www.apkmirror.com/apk/google-inc/android-system-webview/android-system-webview-119-0-6045-194-release/android-system-webview-119-0-6045-194-7-android-apk-download/) |
 | 8.0-9 | 26-28 | 138 | [链接](https://www.apkmirror.com/apk/google-inc/android-system-webview/android-system-webview-138-0-7204-181-release/android-system-webview-138-0-7204-181-5-android-apk-download/) |
 
-备用下载链接：
+备用下载链接（中国移动云盘需登录且开启“电脑模式”）：
 
 - [GitHub](https://github.com/n7n8/ah-browser-fragmentation/releases/tag/Google)
 - [中国移动云盘](https://yun.139.com/shareweb/#/w/i/2zZhr8aQ6nabm)
