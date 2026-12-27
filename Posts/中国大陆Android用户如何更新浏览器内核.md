@@ -93,7 +93,9 @@ Play 商店链接↓
 
 Android SDK Platform-Tools 下载链接：
    
-[Windows](https://dl.google.com/android/repository/platform-tools-latest-windows.zip) [Linux](https://dl.google.com/android/repository/platform-tools-latest-linux.zip) [Mac](https://dl.google.com/android/repository/platform-tools-latest-darwin.zip)
+- [Windows](https://dl.google.com/android/repository/platform-tools-latest-windows.zip)
+- [Linux](https://dl.google.com/android/repository/platform-tools-latest-linux.zip)
+- [Mac](https://dl.google.com/android/repository/platform-tools-latest-darwin.zip)
 
 adb安装命令（如果使用 PowerShell，或 Linux、Mac 的终端，所有 `adb` 都要替换成 `./adb`）：
    
