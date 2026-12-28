@@ -20,6 +20,7 @@
    - [豌豆荚](https://m.wandoujia.com/apps/7672441)
 - <img src="../Media/Microsoft_Edge_Canary_Logo.svg" alt="Edge Canary" width="16"> Microsoft Edge Canary - 支持通过 `.crx` 安装插件
    - [Google Play](https://play.google.com/store/apps/details?id=com.microsoft.emmx.canary)
+   - [APKMirror](https://www.apkmirror.com/apk/microsoft-corporation/microsoft-edge-canary/)
 - <img src="../Media/Firefox_logo.svg" alt="Firefox" width="16"> Mozilla Firefox - 支持插件（[Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/)）
    - [Google Play](https://play.google.com/store/apps/details?id=org.mozilla.firefox)
    - [当快软件园](https://m.downkuai.com/android/167985.html)
