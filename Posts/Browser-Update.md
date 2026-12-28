@@ -5,9 +5,12 @@
    - [APKMirror](https://www.apkmirror.com/apk/google-inc/chrome/)
    - [当快软件园](https://m.downkuai.com/android/52237.html)
    - 下载 [出境易](https://www.chujingapp.com/) 搜索“Chrome”
-   - [TechSpot（138.0.7204.179）](https://www.techspot.com/downloads/4718-google-chrome.html)
-   - [小米应用商店（151.0.7922.71）](https://m.app.mi.com/details?id=com.android.chrome)
-   - [应用宝（138.0.7204.45）](https://a.app.qq.com/o/simple.jsp?pkgname=com.android.chrome)
+   - [TechSpot](https://www.techspot.com/downloads/4718-google-chrome.html)
+      - 版本号：138.0.7204.179
+   - [小米应用商店](https://m.app.mi.com/details?id=com.android.chrome)
+      - 版本号：151.0.7922.71
+   - [应用宝](https://a.app.qq.com/o/simple.jsp?pkgname=com.android.chrome)
+      - 版本号：138.0.7204.45
 - <img src="../Media/Microsoft-Edge.svg" alt="Edge" width="16"> Microsoft Edge - 支持少数“精选插件”
    - [Google Play](https://play.google.com/store/apps/details?id=com.microsoft.emmx)
    - [微软中国 Azure 直链](https://edgemobiledownload.chinacloudsites.cn/EdgeDownloader)
