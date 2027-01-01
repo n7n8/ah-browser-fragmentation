@@ -91,6 +91,7 @@ main/
 11. [测试匠谈 | 微信 H5 兼容性测试理论和实践经验 - 优测](https://utest.21kunpeng.com/home/topic/wxchatH5?hl=zh-CN)
 12. [为何外壳浏览器内核多止步在Chromium32 | ZOL无线资讯](https://appnews.zol.com.cn/453/4535875.html)
 13. [百度 APP 内置浏览器不支持 AVIF 图片格式 - 站长帮](https://www.zhanzhangb.cn/blog/baidu-app-not-avif.html)
+14. [浏览内核 M142 升级的 AI 提效实践导读 浏览内核从 M97 升到 M142，跨 45 个大版本，官方代码改动数千 - 掘金](https://juejin.cn/post/7717174690699051018)
 
 ### GitHub仓库推荐
 
