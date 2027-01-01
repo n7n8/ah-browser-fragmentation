@@ -90,6 +90,7 @@ main/
 10. [浏览器内核版本碎片化才是信创的真难题 - Community - Deepin Technology](https://bbs.deepin.org.cn/phone/en/post/302048)
 11. [测试匠谈 | 微信 H5 兼容性测试理论和实践经验 - 优测](https://utest.21kunpeng.com/home/topic/wxchatH5?hl=zh-CN)
 12. [为何外壳浏览器内核多止步在Chromium32 | ZOL无线资讯](https://appnews.zol.com.cn/453/4535875.html)
+13. [百度 APP 内置浏览器不支持 AVIF 图片格式 - 站长帮](https://www.zhanzhangb.cn/blog/baidu-app-not-avif.html)
 
 ### GitHub仓库推荐
 
