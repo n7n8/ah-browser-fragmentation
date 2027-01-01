@@ -91,6 +91,7 @@ Note: “Stop adding new supply” refers to at least one of the following: "ker
 11. [Insights from a QA Expert | Theory and Practical Experience in WeChat H5 Compatibility Testing - UTest](https://utest.21kunpeng.com/home/topic/wxchatH5?hl=zh-CN)
 12. [Why Do Many Wrapper Browsers Remain Stuck on the Chromium 32 Engine? | ZOL Wireless News](https://appnews.zol.com.cn/453/4535875.html)
 13. [The Baidu App's built-in browser does not support the AVIF image format - Zhanzhangbang](https://www.zhanzhangb.cn/blog/baidu-app-not-avif.html)
+14. [A Guide to AI-Driven Efficiency Gains During the M142 Browser Engine Upgrade: Spanning 45 Major Versions from M97 to M142 with Thousands of Official Code Changes - Juejin](https://juejin.cn/post/7717174690699051018)
 
 ### Recommended GitHub Repositories
 
