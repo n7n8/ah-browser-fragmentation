@@ -90,6 +90,7 @@ Note: “Stop adding new supply” refers to at least one of the following: "ker
 10. [The fragmentation of browser engine versions is the true challenge for the "Xinchuang" (IT innovation/localization) initiative - Community - Deepin Technology](https://bbs.deepin.org.cn/phone/en/post/302048)
 11. [Insights from a QA Expert | Theory and Practical Experience in WeChat H5 Compatibility Testing - UTest](https://utest.21kunpeng.com/home/topic/wxchatH5?hl=zh-CN)
 12. [Why Do Many Wrapper Browsers Remain Stuck on the Chromium 32 Engine? | ZOL Wireless News](https://appnews.zol.com.cn/453/4535875.html)
+13. [The Baidu App's built-in browser does not support the AVIF image format - Zhanzhangbang](https://www.zhanzhangb.cn/blog/baidu-app-not-avif.html)
 
 ### Recommended GitHub Repositories
 
