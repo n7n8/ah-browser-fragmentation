@@ -17,6 +17,9 @@
 - [系统 Webview 更新教程（针对中国大陆 Android）](./%E4%B8%AD%E5%9B%BD%E5%A4%A7%E9%99%86Android%E7%94%A8%E6%88%B7%E5%A6%82%E4%BD%95%E6%9B%B4%E6%96%B0%E6%B5%8F%E8%A7%88%E5%99%A8%E5%86%85%E6%A0%B8.md)
 - [主流 Android 浏览器更新入口](./Browser-Update.md)
 
+表格列表：
+- [Android版本-浏览器内核版本兼容性表.md](../Table/Android%E7%89%88%E6%9C%AC-%E6%B5%8F%E8%A7%88%E5%99%A8%E5%86%85%E6%A0%B8%E7%89%88%E6%9C%AC%E5%85%BC%E5%AE%B9%E6%80%A7%E8%A1%A8.md)
+
 外站教程有：
 [WebView 知识](https://gitee.com/daybreak166/ViaBrowserCollection/blob/master/cn/baike/webview_about.md) 缺点：高度依赖已经收费的123网盘；推荐的 Shizuku 在 Android 17 有兼容性问题
 
